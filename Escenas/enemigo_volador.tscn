@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cev8mi0cbjn5a"]
+
+[ext_resource type="Texture2D" uid="uid://doum6gg8uh64g" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/Idle_1_F_1.png" id="1_2866t"]
+[ext_resource type="Script" uid="uid://b78231rrnyisy" path="res://Escenas/enemigo_volador.gd" id="1_yt468"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1p0dn"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ue6g1"]
+radius = 6.0
+height = 16.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yt468"]
+radius = 6.0
+height = 12.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hbveu"]
+radius = 7.0
+height = 14.0
+
+[node name="EnemigoVolador" type="CharacterBody2D" unique_id=995588893]
+collision_layer = 4
+script = ExtResource("1_yt468")
+vida = 4
+distancia_deteccion = 250.0
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1829475023]
+sprite_frames = SubResource("SpriteFrames_1p0dn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2136300202]
+position = Vector2(0, -2)
+shape = SubResource("CapsuleShape2D_ue6g1")
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=633437914 groups=["Hurtox_enemigo"]]
+collision_layer = 5
+collision_mask = 9
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=1962673124]
+shape = SubResource("CapsuleShape2D_yt468")
+
+[node name="HitboxJugador" type="Area2D" parent="." unique_id=915503293]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitboxJugador" unique_id=399479723]
+shape = SubResource("CapsuleShape2D_hbveu")
+
+[node name="Idle1F1" type="Sprite2D" parent="." unique_id=1777803707]
+position = Vector2(0, 3)
+texture = ExtResource("1_2866t")

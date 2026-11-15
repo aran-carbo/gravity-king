@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://03lrfcaydkqq"]
+
+[ext_resource type="Script" uid="uid://cw38gys2asus5" path="res://enemigo_torreta.gd" id="1_dkneq"]
+[ext_resource type="PackedScene" uid="uid://wxyw1ci4xr7n" path="res://proyectil.tscn" id="2_svlwx"]
+[ext_resource type="Texture2D" uid="uid://dwveanp7tbabf" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/vok4rbt88v251-Photoroom.png" id="3_3jkq5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nxta1"]
+radius = 7.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1p0dn"]
+radius = 7.0
+
+[node name="EnemigoTorreta" type="StaticBody2D" unique_id=1761054964]
+collision_layer = 4
+script = ExtResource("1_dkneq")
+escena_proyectil = ExtResource("2_svlwx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=255514679]
+shape = SubResource("CircleShape2D_nxta1")
+
+[node name="Vok4Rbt88v251Photoroom" type="Sprite2D" parent="." unique_id=253425792]
+position = Vector2(1.9073486e-06, 3.8146973e-06)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_3jkq5")
+region_enabled = true
+region_rect = Rect2(37.10254, 52.230743, 152, 128.61536)
+
+[node name="Hurtox" type="Area2D" parent="." unique_id=1776420289]
+collision_layer = 4
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtox" unique_id=1172820990]
+shape = SubResource("CircleShape2D_1p0dn")

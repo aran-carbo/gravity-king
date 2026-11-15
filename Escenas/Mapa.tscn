@@ -1,0 +1,463 @@
+[gd_scene format=3 uid="uid://smrjvlq08yrh"]
+
+[ext_resource type="Texture2D" uid="uid://bexmagnodfpip" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/18 sin título4.png" id="1_8w5j4"]
+[ext_resource type="PackedScene" uid="uid://vc3w6381ff5u" path="res://Escenas/Player.tscn" id="2_habko"]
+[ext_resource type="Texture2D" uid="uid://d080rl12cj56c" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/18 sin título2.png" id="3_habko"]
+[ext_resource type="Texture2D" uid="uid://dgsafiribpcs7" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/20 sin título (1).png" id="4_3db5g"]
+[ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="6_1p004"]
+[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://enemigo_torreta.tscn" id="7_h5d8a"]
+[ext_resource type="Texture2D" uid="uid://r1u3uid6of2y" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/18 sin título (2).png" id="8_7njfp"]
+[ext_resource type="Texture2D" uid="uid://c0wp0wls0ukpg" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/18 sin título3.png" id="9_bi4ho"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1p004"]
+size = Vector2(184, 673.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7njfp"]
+size = Vector2(160, 249)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bi4ho"]
+size = Vector2(700, 133)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wb5b1"]
+size = Vector2(62, 222)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ian7j"]
+size = Vector2(234, 633)
+
+[node name="Fondo" type="Node2D" unique_id=1028050225]
+
+[node name="20SinTítulo(1)9" type="Sprite2D" parent="." unique_id=1724183162]
+position = Vector2(-146, 61)
+scale = Vector2(0.10240885, 0.032523144)
+texture = ExtResource("4_3db5g")
+
+[node name="20SinTítulo(1)8" type="Sprite2D" parent="." unique_id=498757411]
+position = Vector2(-52, 126.28125)
+scale = Vector2(0.10240885, 0.122743055)
+texture = ExtResource("4_3db5g")
+
+[node name="Player" parent="." unique_id=1114720270 instance=ExtResource("2_habko")]
+position = Vector2(-198, 476)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=2073336590]
+
+[node name="Node2D" type="Node2D" parent="Node2D" unique_id=461414652]
+
+[node name="Node2D" type="Node2D" parent="Node2D/Node2D" unique_id=444693010]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1431772501]
+
+[node name="18SinTítulo5" type="Sprite2D" parent="StaticBody2D" unique_id=558556742]
+position = Vector2(88.99999, 71)
+rotation = -0.008726646
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1940274847]
+position = Vector2(-339, 600.125)
+shape = SubResource("RectangleShape2D_1p004")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=452133514]
+position = Vector2(-128, 56)
+shape = SubResource("RectangleShape2D_7njfp")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D" unique_id=1487790302]
+position = Vector2(-187, 1159)
+shape = SubResource("RectangleShape2D_bi4ho")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D" unique_id=1094311899]
+position = Vector2(-140, 821)
+shape = SubResource("RectangleShape2D_wb5b1")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D" unique_id=1673570418]
+position = Vector2(-45, 618)
+shape = SubResource("RectangleShape2D_ian7j")
+
+[node name="18SinTítulo5" type="Sprite2D" parent="." unique_id=2080503567]
+position = Vector2(2.9999847, 71)
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo6" type="Sprite2D" parent="." unique_id=1863907641]
+position = Vector2(145, 69.78425)
+scale = Vector2(0.061397083, 0.066775516)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 332.60556, 460.50464, 323.73642)
+
+[node name="18SinTítulo9" type="Sprite2D" parent="." unique_id=1410048054]
+position = Vector2(-51, 62)
+rotation = 1.5707964
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(1549.9744, 1119.7794, 235.79492, 353.22058)
+
+[node name="18SinTítulo10" type="Sprite2D" parent="." unique_id=307808349]
+position = Vector2(-59, 19)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo11" type="Sprite2D" parent="." unique_id=825665853]
+position = Vector2(-58, -52)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="20SinTítulo(1)7" type="Sprite2D" parent="." unique_id=1090072715]
+position = Vector2(-161, 59.218758)
+scale = Vector2(0.10240885, 0.24218749)
+texture = ExtResource("4_3db5g")
+
+[node name="EnemigoVolador3" parent="." unique_id=1968615172 instance=ExtResource("6_1p004")]
+position = Vector2(580, -118)
+collision_mask = 3
+distancia_deteccion = 180.0
+
+[node name="EnemigoTorreta2" parent="." unique_id=1761054964 instance=ExtResource("7_h5d8a")]
+position = Vector2(506, -147)
+
+[node name="18SinTítulo16" type="Sprite2D" parent="." unique_id=613993475]
+position = Vector2(47, 11)
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo17" type="Sprite2D" parent="." unique_id=2060574979]
+position = Vector2(-252, 455)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo18" type="Sprite2D" parent="." unique_id=1046729426]
+position = Vector2(-251, 384)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo19" type="Sprite2D" parent="." unique_id=68054269]
+position = Vector2(-253, 526)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="20SinTítulo(1)12" type="Sprite2D" parent="." unique_id=1057522803]
+position = Vector2(-354, 477)
+scale = Vector2(0.10240885, 0.24218749)
+texture = ExtResource("4_3db5g")
+
+[node name="20SinTítulo(1)13" type="Sprite2D" parent="." unique_id=673118747]
+position = Vector2(-46.999996, 481.00003)
+scale = Vector2(0.10240885, 0.24218749)
+texture = ExtResource("4_3db5g")
+
+[node name="18SinTítulo20" type="Sprite2D" parent="." unique_id=2137952380]
+position = Vector2(-151, 383)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo21" type="Sprite2D" parent="." unique_id=867938574]
+position = Vector2(-153, 454)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo22" type="Sprite2D" parent="." unique_id=1573808188]
+position = Vector2(-154, 525)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo23" type="Sprite2D" parent="." unique_id=2086930011]
+position = Vector2(-155, 596)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo24" type="Sprite2D" parent="." unique_id=85428434]
+position = Vector2(-156, 667)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo25" type="Sprite2D" parent="." unique_id=2044159346]
+position = Vector2(-157, 737)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo26" type="Sprite2D" parent="." unique_id=2097358726]
+position = Vector2(-158, 808)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo27" type="Sprite2D" parent="." unique_id=1073178594]
+position = Vector2(-160, 878)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo28" type="Sprite2D" parent="." unique_id=997836231]
+position = Vector2(-253.65918, 596.76227)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo29" type="Sprite2D" parent="." unique_id=281838991]
+position = Vector2(-254.65918, 667.76227)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo30" type="Sprite2D" parent="." unique_id=1234087625]
+position = Vector2(-255.65918, 737.76227)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo31" type="Sprite2D" parent="." unique_id=78375926]
+position = Vector2(-256.65918, 808.76227)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo32" type="Sprite2D" parent="." unique_id=1381794469]
+position = Vector2(-159, 924)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1459.5457, 327.90912, 454.55518, 328.59076)
+
+[node name="18SinTítulo33" type="Sprite2D" parent="." unique_id=252581229]
+position = Vector2(-400, 1103)
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo34" type="Sprite2D" parent="." unique_id=12649468]
+position = Vector2(269, 263.99994)
+rotation = 1.5707964
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(1549.9744, 1119.7794, 235.79492, 353.22058)
+
+[node name="18SinTítulo35" type="Sprite2D" parent="." unique_id=714600237]
+position = Vector2(-103, 923)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo36" type="Sprite2D" parent="." unique_id=183486945]
+position = Vector2(-258, 878.99994)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="20SinTítulo(1)14" type="Sprite2D" parent="." unique_id=226669288]
+position = Vector2(-359, 725)
+scale = Vector2(0.10240885, 0.24218749)
+texture = ExtResource("4_3db5g")
+
+[node name="20SinTítulo(1)15" type="Sprite2D" parent="." unique_id=401689362]
+position = Vector2(-365, 786.1094)
+scale = Vector2(0.10240885, 0.2479456)
+texture = ExtResource("4_3db5g")
+
+[node name="20SinTítulo(1)16" type="Sprite2D" parent="." unique_id=251377630]
+position = Vector2(-52.999996, 723)
+scale = Vector2(0.10240885, 0.24218749)
+texture = ExtResource("4_3db5g")
+
+[node name="20SinTítulo(1)16" type="Sprite2D" parent="20SinTítulo(1)16" unique_id=1918633299]
+position = Vector2(19.529535, 664.77423)
+scale = Vector2(1.0531116, 0.24218749)
+texture = ExtResource("4_3db5g")
+
+[node name="18SinTítulo37" type="Sprite2D" parent="." unique_id=941340488]
+position = Vector2(-316, 926)
+rotation = 3.1415927
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo38" type="Sprite2D" parent="." unique_id=1730021306]
+position = Vector2(-259.99997, 926)
+rotation = 3.1415927
+scale = Vector2(0.061, 0.061)
+texture = ExtResource("9_bi4ho")
+region_enabled = true
+region_rect = Rect2(159.47852, 210.7507, 433.67407, 422.55423)
+
+[node name="18SinTítulo39" type="Sprite2D" parent="." unique_id=158487197]
+position = Vector2(-417.99997, 926)
+rotation = 3.1415927
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(321.23145, 1245.9607, 986.2029, 360.47754)
+
+[node name="18SinTítulo40" type="Sprite2D" parent="." unique_id=49894346]
+position = Vector2(-370, 925.99994)
+rotation = 3.1415927
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(443.33545, 739.11914, 613.03516, 383.27124)
+
+[node name="18SinTítulo41" type="Sprite2D" parent="." unique_id=1839163642]
+position = Vector2(-406, 1258)
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo42" type="Sprite2D" parent="." unique_id=1857447438]
+position = Vector2(-463, 980)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo43" type="Sprite2D" parent="." unique_id=816250717]
+position = Vector2(-464, 1051)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo44" type="Sprite2D" parent="." unique_id=1080319031]
+position = Vector2(-455, 933.99994)
+rotation = 3.1415927
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(1549.9744, 1119.7794, 235.79492, 353.22058)
+
+[node name="18SinTítulo(2)" type="Sprite2D" parent="." unique_id=1864766701]
+position = Vector2(-518, 1024)
+rotation = 3.1415927
+scale = Vector2(0.04, 0.04)
+texture = ExtResource("8_7njfp")
+region_enabled = true
+region_rect = Rect2(423.61377, 339.60147, 668.3606, 488.73874)
+
+[node name="18SinTítulo45" type="Sprite2D" parent="." unique_id=1358773215]
+position = Vector2(-454, 1094)
+rotation = 1.5707964
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(1549.9744, 1119.7794, 235.79492, 353.22058)
+
+[node name="18SinTítulo46" type="Sprite2D" parent="." unique_id=996675069]
+position = Vector2(-634, 1027)
+scale = Vector2(0.061397083, 0.067222334)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(1452.4639, 756.2936, 402.90137, 1064.4059)
+
+[node name="18SinTítulo47" type="Sprite2D" parent="." unique_id=1588419556]
+position = Vector2(-64, 1104)
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo48" type="Sprite2D" parent="." unique_id=1692306781]
+position = Vector2(-259.99997, 926)
+rotation = 3.1415927
+scale = Vector2(0.061, 0.061)
+texture = ExtResource("9_bi4ho")
+region_enabled = true
+region_rect = Rect2(159.47852, 210.7507, 433.67407, 422.55423)
+
+[node name="18SinTítulo49" type="Sprite2D" parent="." unique_id=1928074010]
+position = Vector2(-760, 1065)
+rotation = 3.1415927
+scale = Vector2(0.061, 0.061)
+texture = ExtResource("9_bi4ho")
+region_enabled = true
+region_rect = Rect2(159.47852, 210.7507, 433.67407, 422.55423)
+
+[node name="18SinTítulo(2)2" type="Sprite2D" parent="." unique_id=177684380]
+position = Vector2(78.00006, 1075)
+rotation = 3.1415927
+scale = Vector2(0.04, 0.04)
+texture = ExtResource("8_7njfp")
+region_enabled = true
+region_rect = Rect2(436.14526, 339.60153, 668.3606, 488.73874)
+
+[node name="18SinTítulo50" type="Sprite2D" parent="." unique_id=527465186]
+position = Vector2(-348, 1103)
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(443.33545, 739.11914, 613.03516, 383.27124)
+
+[node name="18SinTítulo51" type="Sprite2D" parent="." unique_id=1817795168]
+position = Vector2(-292, 1105)
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo52" type="Sprite2D" parent="." unique_id=1910515921]
+position = Vector2(-180, 1105)
+scale = Vector2(0.061397083, 0.065439574)
+texture = ExtResource("1_8w5j4")
+region_enabled = true
+region_rect = Rect2(-6.90625, 426.75845, 1410.8413, 384.5663)
+
+[node name="18SinTítulo53" type="Sprite2D" parent="." unique_id=1464537483]
+position = Vector2(-235, 1104)
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(443.33545, 739.11914, 613.03516, 383.27124)
+
+[node name="18SinTítulo54" type="Sprite2D" parent="." unique_id=902133596]
+position = Vector2(-127, 1102)
+scale = Vector2(0.06157498, 0.061)
+texture = ExtResource("3_habko")
+region_enabled = true
+region_rect = Rect2(443.33545, 739.11914, 613.03516, 383.27124)

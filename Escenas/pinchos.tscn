@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://et1epp5ot2lb"]
+
+[ext_resource type="Script" uid="uid://dmjo776yyu8fp" path="res://Escenas/pinchos.gd" id="1_gex0h"]
+[ext_resource type="Texture2D" uid="uid://b0wugebt6qo7v" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/14 sin título (1).png" id="2_gex0h"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_th2v8"]
+radius = 8.000001
+height = 26.0
+
+[node name="Pinchos" type="Area2D" unique_id=104306302]
+collision_mask = 2
+script = ExtResource("1_gex0h")
+
+[node name="14SinTítulo(1)" type="Sprite2D" parent="." unique_id=314935612]
+position = Vector2(12.999999, 12)
+rotation = 0.0017453292
+scale = Vector2(0.044296145, 0.04423451)
+texture = ExtResource("2_gex0h")
+region_enabled = true
+region_rect = Rect2(530.8601, 991.83264, 808.8677, 455.70007)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1332643913]
+position = Vector2(11, 14)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_th2v8")

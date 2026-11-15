@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://hmus15kpvl02"]
+
+[ext_resource type="Script" uid="uid://s4axg33c1wp" path="res://enemigo.gd" id="1_aifod"]
+[ext_resource type="Texture2D" uid="uid://doum6gg8uh64g" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/Idle_1_F_1.png" id="2_rlevt"]
+
+[node name="Enemigo volador 1" type="CharacterBody2D" unique_id=1234190166]
+
+[node name="Idle1F1" type="Sprite2D" parent="." unique_id=1299767127]
+position = Vector2(1, 2)
+texture = ExtResource("2_rlevt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1027621842]
+script = ExtResource("1_aifod")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=404030815]

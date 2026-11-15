@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://vc3w6381ff5u"]
+
+[ext_resource type="Texture2D" uid="uid://688e5qiwn4og" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/Idle_R_1.png" id="1_83e7o"]
+[ext_resource type="Script" uid="uid://d4h7ap43r7i45" path="res://scripts.gd" id="1_wwpud"]
+[ext_resource type="Texture2D" uid="uid://c316emrbi0ltj" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/istockphoto-1478187443-612x612-ezremove-removebg-preview.png" id="3_c1rio"]
+[ext_resource type="Script" uid="uid://dvoek855p5ka4" path="res://Escenas/HUD.gd" id="3_hhy33"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nxta1"]
+radius = 7.0
+height = 16.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1p0dn"]
+radius = 6.9999995
+height = 26.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1114720270 groups=["jugador"]]
+collision_layer = 2
+script = ExtResource("1_wwpud")
+tiempo_aturdimiento = 0.0
+velocidad = 1000.0
+fuerza_salto = 1000.0
+velocidad_dash = 1000.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=113141512]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=255873100]
+position = Vector2(0, 4)
+shape = SubResource("CapsuleShape2D_nxta1")
+
+[node name="IdleR1" type="Sprite2D" parent="." unique_id=1846008338]
+texture = ExtResource("1_83e7o")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=905000961]
+ignore_rotation = false
+zoom = Vector2(0.03, 0.03)
+position_smoothing_enabled = true
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=965855637]
+collision_layer = 9
+collision_mask = 15
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1078115437]
+position = Vector2(6, 4)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_1p0dn")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=163605587]
+script = ExtResource("3_hhy33")
+
+[node name="ContenedorVidas" type="HBoxContainer" parent="HUD" unique_id=1062775731]
+custom_minimum_size = Vector2(60, 60)
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 146.0
+offset_bottom = 50.0
+
+[node name="TextureRect" type="TextureRect" parent="HUD/ContenedorVidas" unique_id=151518562]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+texture = ExtResource("3_c1rio")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="HUD/ContenedorVidas" unique_id=1660557732]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+texture = ExtResource("3_c1rio")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="HUD/ContenedorVidas" unique_id=1580359772]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+texture = ExtResource("3_c1rio")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect4" type="TextureRect" parent="HUD/ContenedorVidas" unique_id=1090445605]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+texture = ExtResource("3_c1rio")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="HUD/ContenedorVidas" unique_id=1519250497]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+texture = ExtResource("3_c1rio")
+expand_mode = 1
+stretch_mode = 5

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://se48e0255gm8"]
+
+[ext_resource type="Script" uid="uid://doub6mw1oning" path="res://portal_nivel.gd" id="1_fmawr"]
+[ext_resource type="Texture2D" uid="uid://cmuyk1sxmt351" path="res://icon.svg" id="2_yck7v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1p0dn"]
+
+[node name="PortalNivel" type="Area2D" unique_id=1704081572]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_fmawr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1419611615]
+shape = SubResource("RectangleShape2D_1p0dn")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1328563149]
+position = Vector2(2.3841858e-07, -7.1525574e-07)
+scale = Vector2(0.15624999, 0.15624999)
+texture = ExtResource("2_yck7v")
