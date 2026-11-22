@@ -16,10 +16,9 @@ height = 26.0
 [node name="Player" type="CharacterBody2D" unique_id=1114720270 groups=["jugador"]]
 collision_layer = 2
 script = ExtResource("1_wwpud")
-tiempo_aturdimiento = 0.0
-velocidad = 1000.0
-fuerza_salto = 1000.0
-velocidad_dash = 1000.0
+velocidad = 300.0
+fuerza_salto = 2000.0
+gravedad = 40000.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=113141512]
 

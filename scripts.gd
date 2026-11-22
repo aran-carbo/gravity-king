@@ -55,16 +55,12 @@ func _ready():
 	add_to_group("jugador")
 	ultimo_suelo_seguro = global_position
 
-	# Recuperar vida y cargas de curación si venimos de otro nivel
-	if DatosJuego.tiene_datos_guardados:
-		vida_actual = min(DatosJuego.vida_actual, vida_maxima)
-		golpes_actuales = DatosJuego.golpes_actuales
-	else:
-		vida_actual = vida_maxima
-		golpes_actuales = 0
+	# Siempre empieza el nivel con la vida rellena y sin cargas acumuladas
+	vida_actual = vida_maxima
+	golpes_actuales = 0
 
 	if hud:
-		hud.actualizar_vidas(vida_actual, tiene_curacion_lista())
+		hud.actualizar_vidas(vida_actual, false)
 
 	if hitbox_shape:
 		hitbox_shape.disabled = true
@@ -73,7 +69,6 @@ func _ready():
 
 
 func _physics_process(delta):
-	
 	if not aturdido:
 		# CAMBIAR GRAVEDAD (requiere haber tocado el suelo/techo)
 		if Input.is_action_just_pressed("cambiar_gravedad") and puede_cambiar_gravedad:
@@ -255,5 +250,4 @@ func activar_invulnerabilidad():
 func morir():
 	if hud:
 		hud.actualizar_vidas(0, false)
-	DatosJuego.reiniciar()
 	get_tree().reload_current_scene()

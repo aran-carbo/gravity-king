@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1p0dn"]
 
 [node name="PortalNivel" type="Area2D" unique_id=1704081572]
-collision_layer = 0
+collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_fmawr")
 
