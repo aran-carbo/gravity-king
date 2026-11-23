@@ -31,7 +31,7 @@ texture = ExtResource("1_83e7o")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=905000961]
 ignore_rotation = false
-zoom = Vector2(0.03, 0.03)
+zoom = Vector2(0.02, 0.02)
 position_smoothing_enabled = true
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=965855637]

@@ -17,5 +17,5 @@ shape = SubResource("CircleShape2D_th2v8")
 
 [node name="OsjDrZPhotoroom" type="Sprite2D" parent="." unique_id=1412647597]
 position = Vector2(5.9604645e-08, 5.9604645e-08)
-scale = Vector2(0.05, 0.05)
+scale = Vector2(200, 200)
 texture = ExtResource("2_oby6o")

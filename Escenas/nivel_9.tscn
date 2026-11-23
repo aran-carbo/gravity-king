@@ -1,0 +1,121 @@
+[gd_scene format=4 uid="uid://bgww81abojbl2"]
+
+[ext_resource type="Texture2D" uid="uid://c78ullvdsycp8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/33 sin título (1) (1) (1) (1).png" id="1_u34fu"]
+[ext_resource type="Texture2D" uid="uid://bjr73kmwbbncs" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título.png" id="2_osw8g"]
+[ext_resource type="Texture2D" uid="uid://b8oafrubmwhli" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/33 sin título (1) (2) (1).png" id="3_cliv1"]
+[ext_resource type="Texture2D" uid="uid://c0a0i5tjbjpd6" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/33 sin título (1) (2).png" id="4_64hch"]
+[ext_resource type="Texture2D" uid="uid://bfjrrjjvfgux5" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título3.png" id="5_1ugrd"]
+[ext_resource type="Texture2D" uid="uid://bryfrudddh2i" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1).png" id="6_gcont"]
+[ext_resource type="Texture2D" uid="uid://nm35vdbkhkdb" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título6.png" id="7_511pv"]
+[ext_resource type="Texture2D" uid="uid://0j6k4204xxwn" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1).png" id="8_uccob"]
+[ext_resource type="Texture2D" uid="uid://bvvqiqf67xhti" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1) (1).png" id="9_ccima"]
+[ext_resource type="Texture2D" uid="uid://b7k8bubwk7o63" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1) (3).png" id="10_h4wjy"]
+[ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="11_hpg3h"]
+[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://enemigo_torreta.tscn" id="12_h47vd"]
+[ext_resource type="PackedScene" uid="uid://vc3w6381ff5u" path="res://Escenas/Player.tscn" id="13_osw8g"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qjey7"]
+texture = ExtResource("1_u34fu")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xcfhp"]
+texture = ExtResource("2_osw8g")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3ji7y"]
+texture = ExtResource("3_cliv1")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_as5ds"]
+texture = ExtResource("4_64hch")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1n455"]
+texture = ExtResource("5_1ugrd")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mlwy7"]
+texture = ExtResource("6_gcont")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5t38o"]
+texture = ExtResource("7_511pv")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x6yh0"]
+texture = ExtResource("8_uccob")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5f8qw"]
+texture = ExtResource("9_ccima")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s31kv"]
+texture = ExtResource("10_h4wjy")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSet" id="TileSet_dgifs"]
+tile_size = Vector2i(2040, 2040)
+physics_layer_0/collision_layer = 1
+sources/1 = SubResource("TileSetAtlasSource_xcfhp")
+sources/0 = SubResource("TileSetAtlasSource_qjey7")
+sources/2 = SubResource("TileSetAtlasSource_3ji7y")
+sources/3 = SubResource("TileSetAtlasSource_as5ds")
+sources/4 = SubResource("TileSetAtlasSource_1n455")
+sources/5 = SubResource("TileSetAtlasSource_mlwy7")
+sources/6 = SubResource("TileSetAtlasSource_5t38o")
+sources/7 = SubResource("TileSetAtlasSource_x6yh0")
+sources/8 = SubResource("TileSetAtlasSource_5f8qw")
+sources/9 = SubResource("TileSetAtlasSource_s31kv")
+
+[node name="Nivel_9" type="Node2D" unique_id=1830946189]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=829539604]
+tile_map_data = PackedByteArray("AAD+/wQAAAAAAAAAAAD//wQAAAAAAAAAAAAAAAQAAAAAAAAAAAABAAQAAAAAAAAAAAACAAQAAAAAAAAAAAADAAQAAAAAAAAAAAD9/wQAAAAAAAAAAAD8/wQAAAAAAAAAAAD7/wQAAAAAAAAAAAD7//7/AgAAAAAAAAD8//7/AgAAAAAAAAD9//7/AgAAAAAAAAD+//7/AgAAAAAAAAD///7/AgAAAAAAAAAAAP7/AgAAAAAAAAABAP7/AgAAAAAAAAACAP7/AgAAAAAAAAADAP7/AgAAAAAAAAAEAAQAAAAAAAAAAAAFAAQAAAAAAAAAAAAGAAQAAAAAAAAAAAAHAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAJAAQAAAAAAAAAAAAKAAQAAAAAAAAAAAALAP//AAAAAAAAAAAMAP//AAAAAAAAAAANAP//AAAAAAAAAAALAAMAAwAAAAAAAAALAAIAAwAAAAAAAAALAAEAAwAAAAAAAAALAAAAAwAAAAAAAAANAAMAAQAAAAAAAAANAAIAAQAAAAAAAAANAAEAAQAAAAAAAAANAAAAAQAAAAAAAAAGAPn/AgAAAAAAAAAHAPn/AgAAAAAAAAAIAPn/AgAAAAAAAAAJAPn/AgAAAAAAAAAKAPn/AgAAAAAAAAALAPn/AgAAAAAAAAAMAPn/AgAAAAAAAAANAPn/AgAAAAAAAAAOAPn/AgAAAAAAAAAPAPn/AgAAAAAAAAAQAPn/AgAAAAAAAAARAPn/AgAAAAAAAAASAP//AgAAAAAAAAATAP//AgAAAAAAAAAUAP//AgAAAAAAAAAOAAQAAAAAAAAAAAAPAAQAAAAAAAAAAAAQAAQAAAAAAAAAAAARAAQAAAAAAAAAAAASAAQAAAAAAAAAAAATAAQAAAAAAAAAAAAUAAQAAAAAAAAAAAAVAAQAAAAAAAAAAAAWAAQAAAAAAAAAAAAUAP7/AQAAAAAAAAAUAP3/AQAAAAAAAAAUAPz/AQAAAAAAAAAUAPv/AQAAAAAAAAAUAPr/AQAAAAAAAAASAP7/AwAAAAAAAAASAP3/AwAAAAAAAAASAPz/AwAAAAAAAAASAPv/AwAAAAAAAAASAPr/AwAAAAAAAAAVAPn/AgAAAAAAAAAWAPn/AgAAAAAAAAAXAPn/AgAAAAAAAAAYAPn/BAAAAAAAAAALAAQABAAAAAAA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")
+tile_set = SubResource("TileSet_dgifs")
+
+[node name="EnemigoVolador5" parent="." unique_id=995588893 instance=ExtResource("11_hpg3h")]
+position = Vector2(75459, -4187)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 175.0
+
+[node name="EnemigoVolador6" parent="." unique_id=1919120205 instance=ExtResource("11_hpg3h")]
+position = Vector2(51981, 626)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 175.0
+
+[node name="EnemigoTorreta9" parent="." unique_id=1761054964 instance=ExtResource("12_h47vd")]
+position = Vector2(68433, -5048)
+scale = Vector2(200, 200)
+
+[node name="EnemigoTorreta10" parent="." unique_id=2073295010 instance=ExtResource("12_h47vd")]
+position = Vector2(127714.99, 20074)
+scale = Vector2(200, 200)
+
+[node name="Player" parent="." unique_id=1114720270 instance=ExtResource("13_osw8g")]
+position = Vector2(-1105.0005, 2935)
+scale = Vector2(100, 100)
+tiempo_aturdimiento = 0.0
+velocidad = 8000.0
+fuerza_salto = 15000.0
+velocidad_dash = 16000.0

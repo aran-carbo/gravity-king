@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://vj2kiisxf06g" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/Qg0pJL.png" id="6_5us05"]
 [ext_resource type="Texture2D" uid="uid://d3mx8o4oub2i1" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/d0f1576a-c986-40a9-b436-df9d8e88b190_bg_removed.png.png" id="7_udchn"]
 [ext_resource type="PackedScene" uid="uid://se48e0255gm8" path="res://Escenas/portal_nivel.tscn" id="8_5us05"]
+[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://enemigo_torreta.tscn" id="9_udchn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3c2k2"]
 texture = ExtResource("1_w7dep")
@@ -29,9 +30,9 @@ tile_set = SubResource("TileSet_1p0dn")
 [node name="Player" parent="." unique_id=1114720270 instance=ExtResource("2_g1bbh")]
 position = Vector2(3585, 24176)
 scale = Vector2(100, 100)
-velocidad = 85.0
-fuerza_salto = 225.0
-gravedad = 980.0
+velocidad = 8000.0
+fuerza_salto = 15000.0
+velocidad_dash = 16000.0
 
 [node name="Pinchos" parent="." unique_id=104306302 instance=ExtResource("3_ftdqf")]
 position = Vector2(79577.99, -1955)
@@ -253,3 +254,7 @@ texture = ExtResource("7_udchn")
 position = Vector2(16922, 1164.998)
 scale = Vector2(100, 100)
 siguiente_nivel = "uid://cc7akcy8ltqep"
+
+[node name="EnemigoTorreta2" parent="." unique_id=1761054964 instance=ExtResource("9_udchn")]
+position = Vector2(32749, 24557)
+scale = Vector2(200, 200)

@@ -72,7 +72,7 @@ position = Vector2(-140, 821)
 shape = SubResource("RectangleShape2D_wb5b1")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D" unique_id=1673570418]
-position = Vector2(-45, 618)
+position = Vector2(-56, 617)
 shape = SubResource("RectangleShape2D_ian7j")
 
 [node name="18SinTítulo5" type="Sprite2D" parent="." unique_id=2080503567]

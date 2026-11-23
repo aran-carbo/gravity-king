@@ -1,0 +1,363 @@
+[gd_scene format=4 uid="uid://ca5lmoihwr1ws"]
+
+[ext_resource type="Texture2D" uid="uid://c78ullvdsycp8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/33 sin título (1) (1) (1) (1).png" id="1_m2rsr"]
+[ext_resource type="Texture2D" uid="uid://bjr73kmwbbncs" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título.png" id="2_boglb"]
+[ext_resource type="Texture2D" uid="uid://b8oafrubmwhli" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/33 sin título (1) (2) (1).png" id="3_f1ngb"]
+[ext_resource type="Texture2D" uid="uid://c0a0i5tjbjpd6" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/33 sin título (1) (2).png" id="4_jq340"]
+[ext_resource type="Texture2D" uid="uid://bfjrrjjvfgux5" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título3.png" id="5_fj4lc"]
+[ext_resource type="Texture2D" uid="uid://bryfrudddh2i" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1).png" id="6_gfiuy"]
+[ext_resource type="Texture2D" uid="uid://nm35vdbkhkdb" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título6.png" id="7_e4t77"]
+[ext_resource type="Texture2D" uid="uid://0j6k4204xxwn" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1).png" id="8_plx01"]
+[ext_resource type="Texture2D" uid="uid://bvvqiqf67xhti" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1) (1).png" id="9_gwram"]
+[ext_resource type="Texture2D" uid="uid://b7k8bubwk7o63" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1) (3).png" id="10_trl6h"]
+[ext_resource type="Texture2D" uid="uid://pmm252r236b" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/wmremove-transformed.webp" id="11_00605"]
+[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://enemigo_torreta.tscn" id="12_ir7dq"]
+[ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="13_uyfw3"]
+[ext_resource type="PackedScene" uid="uid://et1epp5ot2lb" path="res://Escenas/pinchos.tscn" id="14_boglb"]
+[ext_resource type="PackedScene" uid="uid://vc3w6381ff5u" path="res://Escenas/Player.tscn" id="15_f1ngb"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2tsj2"]
+texture = ExtResource("1_m2rsr")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_orhnh"]
+texture = ExtResource("2_boglb")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yniqe"]
+texture = ExtResource("3_f1ngb")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3nqfp"]
+texture = ExtResource("4_jq340")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mm58j"]
+texture = ExtResource("5_fj4lc")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_slcog"]
+texture = ExtResource("6_gfiuy")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_thqxj"]
+texture = ExtResource("7_e4t77")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mycsw"]
+texture = ExtResource("8_plx01")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xwfnv"]
+texture = ExtResource("9_gwram")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1eavg"]
+texture = ExtResource("10_trl6h")
+texture_region_size = Vector2i(2040, 2040)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1020, -1020, 1020, -1020, 1020, 1020, -1020, 1020)
+
+[sub_resource type="TileSet" id="TileSet_grgly"]
+tile_size = Vector2i(2040, 2040)
+physics_layer_0/collision_layer = 1
+sources/1 = SubResource("TileSetAtlasSource_orhnh")
+sources/0 = SubResource("TileSetAtlasSource_2tsj2")
+sources/2 = SubResource("TileSetAtlasSource_yniqe")
+sources/3 = SubResource("TileSetAtlasSource_3nqfp")
+sources/4 = SubResource("TileSetAtlasSource_mm58j")
+sources/5 = SubResource("TileSetAtlasSource_slcog")
+sources/6 = SubResource("TileSetAtlasSource_thqxj")
+sources/7 = SubResource("TileSetAtlasSource_mycsw")
+sources/8 = SubResource("TileSetAtlasSource_xwfnv")
+sources/9 = SubResource("TileSetAtlasSource_1eavg")
+
+[node name="Nivel_8" type="Node2D" unique_id=1615183814]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1043345581]
+tile_map_data = PackedByteArray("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")
+tile_set = SubResource("TileSet_grgly")
+
+[node name="WmremoveTransformed" type="Sprite2D" parent="." unique_id=1182482178]
+position = Vector2(104949, 3462)
+scale = Vector2(12.834612, 12.007142)
+texture = ExtResource("11_00605")
+
+[node name="WmremoveTransformed2" type="Sprite2D" parent="." unique_id=141652112]
+position = Vector2(125169.01, 2559)
+scale = Vector2(12.834612, 12.007142)
+texture = ExtResource("11_00605")
+
+[node name="WmremoveTransformed3" type="Sprite2D" parent="." unique_id=1219565101]
+position = Vector2(23565.002, -11023)
+scale = Vector2(12.834612, 12.007142)
+texture = ExtResource("11_00605")
+
+[node name="WmremoveTransformed4" type="Sprite2D" parent="." unique_id=485287971]
+position = Vector2(30885, -4496.001)
+scale = Vector2(12.834612, 12.007142)
+texture = ExtResource("11_00605")
+
+[node name="WmremoveTransformed5" type="Sprite2D" parent="." unique_id=119099591]
+position = Vector2(50553, -792)
+scale = Vector2(12.834612, 12.007142)
+texture = ExtResource("11_00605")
+
+[node name="EnemigoTorreta8" parent="." unique_id=1761054964 instance=ExtResource("12_ir7dq")]
+position = Vector2(43375, -13201)
+scale = Vector2(200, 200)
+
+[node name="EnemigoVolador5" parent="." unique_id=995588893 instance=ExtResource("13_uyfw3")]
+position = Vector2(96984, -8967.998)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 175.0
+
+[node name="EnemigoVolador6" parent="." unique_id=2133538222 instance=ExtResource("13_uyfw3")]
+position = Vector2(137857, -8755)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 175.0
+
+[node name="EnemigoTorreta9" parent="." unique_id=1872105363 instance=ExtResource("12_ir7dq")]
+position = Vector2(116798, -9038.999)
+scale = Vector2(200, 200)
+
+[node name="Pinchos2" parent="." unique_id=104306302 instance=ExtResource("14_boglb")]
+position = Vector2(19787, -14128)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos11" parent="." unique_id=998595302 instance=ExtResource("14_boglb")]
+position = Vector2(23065, -14163)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos12" parent="." unique_id=1946084595 instance=ExtResource("14_boglb")]
+position = Vector2(26373, -14135)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos13" parent="." unique_id=1376447500 instance=ExtResource("14_boglb")]
+position = Vector2(29588, -14316)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos14" parent="." unique_id=618942636 instance=ExtResource("14_boglb")]
+position = Vector2(32847, -14316)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos15" parent="." unique_id=844059896 instance=ExtResource("14_boglb")]
+position = Vector2(35492, -14413)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos16" parent="." unique_id=1066625134 instance=ExtResource("14_boglb")]
+position = Vector2(38659, -14594)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos3" parent="." unique_id=1398957236 instance=ExtResource("14_boglb")]
+position = Vector2(-1621, -14037)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos17" parent="." unique_id=762289620 instance=ExtResource("14_boglb")]
+position = Vector2(1657, -14072)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos18" parent="." unique_id=1868799274 instance=ExtResource("14_boglb")]
+position = Vector2(4965, -14044)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos19" parent="." unique_id=1308433353 instance=ExtResource("14_boglb")]
+position = Vector2(8180, -14225)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos20" parent="." unique_id=1525291397 instance=ExtResource("14_boglb")]
+position = Vector2(11439, -14225)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos21" parent="." unique_id=44447340 instance=ExtResource("14_boglb")]
+position = Vector2(14084, -14322)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos22" parent="." unique_id=1403904247 instance=ExtResource("14_boglb")]
+position = Vector2(17251, -14503)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos4" parent="." unique_id=1675090199 instance=ExtResource("14_boglb")]
+position = Vector2(84886, -13914)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos23" parent="." unique_id=2030234130 instance=ExtResource("14_boglb")]
+position = Vector2(88164, -13949)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos24" parent="." unique_id=791402997 instance=ExtResource("14_boglb")]
+position = Vector2(91472, -13921)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos25" parent="." unique_id=1236448979 instance=ExtResource("14_boglb")]
+position = Vector2(66300, -16130)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos26" parent="." unique_id=764560936 instance=ExtResource("14_boglb")]
+position = Vector2(69559, -16130)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos27" parent="." unique_id=413554161 instance=ExtResource("14_boglb")]
+position = Vector2(76538, -14011)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos28" parent="." unique_id=530843524 instance=ExtResource("14_boglb")]
+position = Vector2(79183, -14108)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos29" parent="." unique_id=1282482164 instance=ExtResource("14_boglb")]
+position = Vector2(82350, -14289)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos30" parent="." unique_id=633017147 instance=ExtResource("14_boglb")]
+position = Vector2(72526, -16130.001)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos5" parent="." unique_id=1048754449 instance=ExtResource("14_boglb")]
+position = Vector2(121448, -20328)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos31" parent="." unique_id=1543904887 instance=ExtResource("14_boglb")]
+position = Vector2(124726, -20363)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos32" parent="." unique_id=139469814 instance=ExtResource("14_boglb")]
+position = Vector2(128034, -20335)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos33" parent="." unique_id=1700608681 instance=ExtResource("14_boglb")]
+position = Vector2(113100, -20425)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos34" parent="." unique_id=751761692 instance=ExtResource("14_boglb")]
+position = Vector2(115745, -20522)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos35" parent="." unique_id=525534156 instance=ExtResource("14_boglb")]
+position = Vector2(118912, -20703)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos6" parent="." unique_id=500620020 instance=ExtResource("14_boglb")]
+position = Vector2(103247, -17923)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos36" parent="." unique_id=1662780335 instance=ExtResource("14_boglb")]
+position = Vector2(106525, -17958)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos37" parent="." unique_id=1067460279 instance=ExtResource("14_boglb")]
+position = Vector2(109833, -17930)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos38" parent="." unique_id=1640813540 instance=ExtResource("14_boglb")]
+position = Vector2(94899, -18020)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos39" parent="." unique_id=892145177 instance=ExtResource("14_boglb")]
+position = Vector2(97544, -18117)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos40" parent="." unique_id=854494243 instance=ExtResource("14_boglb")]
+position = Vector2(100711, -18298)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos41" parent="." unique_id=495105094 instance=ExtResource("14_boglb")]
+position = Vector2(131562, -20254.998)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos7" parent="." unique_id=2093322783 instance=ExtResource("14_boglb")]
+position = Vector2(153200, -16079)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos42" parent="." unique_id=1115215183 instance=ExtResource("14_boglb")]
+position = Vector2(135230, -18359)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos43" parent="." unique_id=415495149 instance=ExtResource("14_boglb")]
+position = Vector2(138538, -18331)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos44" parent="." unique_id=1972997469 instance=ExtResource("14_boglb")]
+position = Vector2(144852, -16176)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos45" parent="." unique_id=1497914790 instance=ExtResource("14_boglb")]
+position = Vector2(147497, -16273)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos46" parent="." unique_id=1201685441 instance=ExtResource("14_boglb")]
+position = Vector2(150664, -16454)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Pinchos47" parent="." unique_id=314740326 instance=ExtResource("14_boglb")]
+position = Vector2(142066, -18250.998)
+rotation = 3.1415927
+scale = Vector2(100, 100)
+
+[node name="Player" parent="." unique_id=1114720270 instance=ExtResource("15_f1ngb")]
+position = Vector2(4039.9995, -5117)
+scale = Vector2(100, 100)
+tiempo_aturdimiento = 0.0
+velocidad = 8000.0
+fuerza_salto = 15000.0
+velocidad_dash = 16000.0
