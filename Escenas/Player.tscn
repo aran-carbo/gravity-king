@@ -10,13 +10,13 @@ radius = 7.0
 height = 16.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1p0dn"]
-radius = 6.9999995
-height = 26.0
+radius = 12.0
+height = 48.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1114720270 groups=["jugador"]]
 collision_layer = 2
 script = ExtResource("1_wwpud")
-velocidad = 300.0
+velocidad = 8000.0
 fuerza_salto = 2000.0
 gravedad = 40000.0
 
@@ -39,7 +39,7 @@ collision_layer = 9
 collision_mask = 15
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1078115437]
-position = Vector2(6, 4)
+position = Vector2(16, 3)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_1p0dn")
 

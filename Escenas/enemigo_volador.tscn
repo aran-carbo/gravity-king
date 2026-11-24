@@ -23,6 +23,8 @@ script = ExtResource("1_yt468")
 vida = 4
 velocidad = 40000.0
 distancia_deteccion = 250.0
+fuerza_retroceso = 24000.0
+fuerza_rebote_choque = 0.0
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1829475023]
 sprite_frames = SubResource("SpriteFrames_1p0dn")

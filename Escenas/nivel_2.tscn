@@ -31,7 +31,7 @@ tile_set = SubResource("TileSet_1p0dn")
 position = Vector2(3585, 24176)
 scale = Vector2(100, 100)
 velocidad = 8000.0
-fuerza_salto = 15000.0
+fuerza_salto = 20000.0
 velocidad_dash = 16000.0
 
 [node name="Pinchos" parent="." unique_id=104306302 instance=ExtResource("3_ftdqf")]

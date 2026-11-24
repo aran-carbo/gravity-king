@@ -120,12 +120,6 @@ scale = Vector2(100, 100)
 velocidad = 6000.0
 distancia = 150000.0
 
-[node name="EnemigoVolador2" parent="." unique_id=995588893 instance=ExtResource("13_pgu27")]
-position = Vector2(43177, 3794.9998)
-scale = Vector2(100, 100)
-velocidad = 8000.0
-distancia_deteccion = 175.0
-
 [node name="Pinchos4" parent="." unique_id=104306302 instance=ExtResource("14_lgsnu")]
 position = Vector2(24861, 7941)
 scale = Vector2(100, 100)
@@ -189,3 +183,11 @@ tiempo_aturdimiento = 0.0
 velocidad = 8000.0
 fuerza_salto = 15000.0
 velocidad_dash = 16000.0
+
+[node name="EnemigoVolador4" parent="." unique_id=995588893 instance=ExtResource("13_pgu27")]
+position = Vector2(42627.992, 2697.9998)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 20000.0
+fuerza_retroceso = 24000.0
+fuerza_rebote_choque = 18000.0

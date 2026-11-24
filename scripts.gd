@@ -11,13 +11,21 @@ var golpes_actuales: int = 0
 
 @onready var hud = get_node_or_null("HUD")
 
+# --- RETROCESO AL RECIBIR DAÑO (KNOCKBACK) ---
+@export var fuerza_retroceso_x: float = 180.0
+@export var fuerza_retroceso_y: float = 160.0
+@export var duracion_retroceso: float = 0.25
+var tiempo_retroceso: float = 0.0
+
 # --- ATURDIMIENTO (STUN) ---
 var aturdido: bool = false
-@export var tiempo_aturdimiento: float = 1.0
+@export var tiempo_aturdimiento: float = 0.45
 
 # --- SUELO SEGURO (CHECKPOINT PINCHOS) ---
 var ultimo_suelo_seguro: Vector2
+var ultima_gravedad_segura: bool = false
 var historial_suelo: Array[Vector2] = []
+var historial_gravedad: Array[bool] = []
 @export var margen_seguridad_frames: int = 20
 
 # --- MOVIMIENTO ---
@@ -54,8 +62,8 @@ var atacando: bool = false
 func _ready():
 	add_to_group("jugador")
 	ultimo_suelo_seguro = global_position
+	ultima_gravedad_segura = gravedad_invertida
 
-	# Siempre empieza el nivel con la vida rellena y sin cargas acumuladas
 	vida_actual = vida_maxima
 	golpes_actuales = 0
 
@@ -69,6 +77,9 @@ func _ready():
 
 
 func _physics_process(delta):
+	if tiempo_retroceso > 0.0:
+		tiempo_retroceso -= delta
+
 	if not aturdido:
 		# CAMBIAR GRAVEDAD (requiere haber tocado el suelo/techo)
 		if Input.is_action_just_pressed("cambiar_gravedad") and puede_cambiar_gravedad:
@@ -110,7 +121,8 @@ func _physics_process(delta):
 		if Input.is_action_just_pressed("curar") and tiene_curacion_lista() and vida_actual < vida_maxima:
 			curar()
 	else:
-		if not haciendo_dash:
+		# Solo frena en seco cuando ya ha terminado el impulso del retroceso
+		if not haciendo_dash and tiempo_retroceso <= 0.0:
 			velocity.x = 0.0
 
 	# GRAVEDAD
@@ -126,13 +138,17 @@ func _physics_process(delta):
 	if is_on_floor() and not aturdido:
 		puede_cambiar_gravedad = true
 		historial_suelo.append(global_position)
+		historial_gravedad.append(gravedad_invertida)
 
 		if historial_suelo.size() > margen_seguridad_frames:
 			historial_suelo.pop_front()
+			historial_gravedad.pop_front()
 
 		ultimo_suelo_seguro = historial_suelo[0]
+		ultima_gravedad_segura = historial_gravedad[0]
 	else:
 		historial_suelo.clear()
+		historial_gravedad.clear()
 
 
 func hacer_dash():
@@ -205,7 +221,7 @@ func curar():
 	tween.tween_property(self, "modulate", Color.WHITE, 0.15)
 
 
-func recibir_dano(cantidad: int):
+func recibir_dano(cantidad: int, origen: Vector2 = Vector2.INF):
 	if invulnerable:
 		return
 
@@ -217,21 +233,53 @@ func recibir_dano(cantidad: int):
 		morir()
 	else:
 		activar_invulnerabilidad()
-		aturdir()
+
+		# Calcula hacia qué lado empujar a la seta respecto al enemigo
+		var mi_pos = global_position
+		var col = find_child("CollisionShape2D", true, false)
+		if col is Node2D:
+			mi_pos = col.global_position
+
+		var dir_empuje: float = 0.0
+		if origen != Vector2.INF:
+			dir_empuje = sign(mi_pos.x - origen.x)
+
+		# Si no hay posición de origen, empuja hacia atrás respecto a donde mira
+		if dir_empuje == 0.0:
+			dir_empuje = -direccion
+
+		var salto_y = fuerza_retroceso_y if gravedad_invertida else -fuerza_retroceso_y
+		aturdir(Vector2(dir_empuje * fuerza_retroceso_x, salto_y))
 
 
 func caer_en_pinchos(dano: int = 1):
 	recibir_dano(dano)
 	if vida_actual > 0:
+		tiempo_retroceso = 0.0
 		velocity = Vector2.ZERO
 		global_position = ultimo_suelo_seguro
+
+		# Restaura la gravedad, la dirección del suelo y la cámara del checkpoint
+		gravedad_invertida = ultima_gravedad_segura
+		up_direction = Vector2.DOWN if gravedad_invertida else Vector2.UP
+		puede_cambiar_gravedad = true
+
+		if tween_camara != null and tween_camara.is_running():
+			tween_camara.kill()
+
+		var destino = PI if gravedad_invertida else 0.0
+		tween_camara = create_tween()
+		tween_camara.tween_property(camera, "rotation", destino, 0.25).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+
 		aturdir()
 
 
-func aturdir():
+func aturdir(empuje: Vector2 = Vector2.ZERO):
 	aturdido = true
 	haciendo_dash = false
-	velocity = Vector2.ZERO
+	velocity = empuje
+	if empuje != Vector2.ZERO:
+		tiempo_retroceso = duracion_retroceso
 	await get_tree().create_timer(tiempo_aturdimiento).timeout
 	aturdido = false
 

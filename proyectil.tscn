@@ -4,18 +4,17 @@
 [ext_resource type="Texture2D" uid="uid://cmu87ntq2xq7o" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/osjDrZ-Photoroom.png" id="2_oby6o"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_th2v8"]
-radius = 5.0990195
+radius = 387.50485
 
 [node name="Proyectil" type="Area2D" unique_id=418405204]
 collision_layer = 0
 collision_mask = 3
 script = ExtResource("1_etydj")
-velocidad = 100.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=530102578]
 shape = SubResource("CircleShape2D_th2v8")
 
 [node name="OsjDrZPhotoroom" type="Sprite2D" parent="." unique_id=1412647597]
 position = Vector2(5.9604645e-08, 5.9604645e-08)
-scale = Vector2(200, 200)
+scale = Vector2(5, 5)
 texture = ExtResource("2_oby6o")

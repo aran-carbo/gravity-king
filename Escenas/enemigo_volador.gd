@@ -7,7 +7,7 @@ extends CharacterBody2D
 @export var dano: int = 1
 
 # --- DETECCIÓN DE DISTANCIA ---
-@export_range(30.0, 500.0, 5.0) var distancia_deteccion: float = 120.0:
+@export var distancia_deteccion: float = 120.0:
 	set(valor):
 		distancia_deteccion = valor
 		queue_redraw() # Redibuja el círculo en el editor si cambias el valor
@@ -76,8 +76,8 @@ func _physics_process(delta):
 # Dibuja el radio de detección en el editor 2D para calibrar la distancia visualmente
 func _draw():
 	if Engine.is_editor_hint() and mostrar_rango_en_editor:
-		draw_circle(Vector2.ZERO, distancia_deteccion, Color(1, 0.2, 0.2, 0.15))
-		draw_arc(Vector2.ZERO, distancia_deteccion, 0, TAU, 32, Color(1, 0.2, 0.2, 0.6), 1.5)
+		var radio_real = distancia_deteccion / scale.x
+		draw_circle(Vector2.ZERO, radio_real, Color(1, 0, 0, 0.25))
 
 
 func recibir_dano(cantidad: int):

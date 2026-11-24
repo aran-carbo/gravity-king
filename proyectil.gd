@@ -1,32 +1,39 @@
 extends Area2D
 
-@export var velocidad: float = 150.0
-@export var dano: int = 1
-@export var tiempo_vida: float = 4.0
-
-var direccion: Vector2 = Vector2.RIGHT:
-	set(valor):
-		direccion = valor
-		rotation = direccion.angle() # Orienta el sprite hacia donde viaja
+var velocidad: float = 12000.0
+var dano: int = 1
+var direccion: Vector2 = Vector2.ZERO
 
 
 func _ready():
-	body_entered.connect(_on_body_entered)
-	
-	# Se elimina automáticamente tras unos segundos si no choca con nada
-	await get_tree().create_timer(tiempo_vida).timeout
+	set_physics_process(true)
+	velocidad = 12000.0
+
+	print("Bala -> pos: ", global_position, " | dir: ", direccion)
+
+	if not body_entered.is_connected(_on_body_entered):
+		body_entered.connect(_on_body_entered)
+
+	# Se destruye sola a los 5 segundos si no choca con nada
+	await get_tree().create_timer(5.0).timeout
 	queue_free()
 
 
 func _physics_process(delta):
-	# Avanza siempre en línea recta sin cambiar de rumbo
-	position += direccion * velocidad * delta
+	global_position += direccion * velocidad * delta
 
 
 func _on_body_entered(body):
-	# Si golpea al jugador, le quita vida
-	if body.has_method("recibir_dano"):
-		body.recibir_dano(dano)
-	
-	# Tanto si toca al jugador como si choca contra una pared/suelo, desaparece
+	# Ignora a las torretas y a otros enemigos
+	if body.is_in_group("enemigos") or "Torreta" in body.name:
+		return
+
+	# Daña al jugador y desaparece
+	if body.is_in_group("jugador") or body.name == "Player":
+		if body.has_method("recibir_dano"):
+			body.recibir_dano(dano)
+		queue_free()
+		return
+
+	# Desaparece al chocar con paredes o suelo
 	queue_free()

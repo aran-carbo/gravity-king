@@ -100,10 +100,6 @@ scale = Vector2(100, 100)
 velocidad = 6000.0
 distancia = 150000.0
 
-[node name="EnemigoTorreta6" parent="EnemigoCaminador2" unique_id=1761054964 instance=ExtResource("12_e3dab")]
-position = Vector2(2758, -8698)
-scale = Vector2(200, 200)
-
 [node name="EnemigoCaminador3" parent="." unique_id=1935821436 instance=ExtResource("11_x75t8")]
 position = Vector2(78225, -24737)
 scale = Vector2(100, 100)
@@ -119,30 +115,6 @@ distancia = 150000.0
 [node name="EnemigoTorreta4" parent="." unique_id=630820293 instance=ExtResource("12_e3dab")]
 position = Vector2(82584, 7148.9995)
 scale = Vector2(200, 200)
-
-[node name="EnemigoVolador2" parent="." unique_id=995588893 instance=ExtResource("13_k3arf")]
-position = Vector2(4085.9998, -41283)
-scale = Vector2(100, 100)
-velocidad = 8000.0
-distancia_deteccion = 175.0
-
-[node name="EnemigoVolador3" parent="." unique_id=44669399 instance=ExtResource("13_k3arf")]
-position = Vector2(62546, -11817)
-scale = Vector2(100, 100)
-velocidad = 8000.0
-distancia_deteccion = 175.0
-
-[node name="EnemigoVolador4" parent="." unique_id=640415249 instance=ExtResource("13_k3arf")]
-position = Vector2(38481, -10878)
-scale = Vector2(100, 100)
-velocidad = 8000.0
-distancia_deteccion = 175.0
-
-[node name="EnemigoVolador5" parent="." unique_id=118113372 instance=ExtResource("13_k3arf")]
-position = Vector2(86846, -27430)
-scale = Vector2(100, 100)
-velocidad = 8000.0
-distancia_deteccion = 175.0
 
 [node name="EnemigoTorreta5" parent="." unique_id=153534575 instance=ExtResource("12_e3dab")]
 position = Vector2(11328, -45794)
@@ -230,3 +202,27 @@ tiempo_aturdimiento = 0.0
 velocidad = 8000.0
 fuerza_salto = 15000.0
 velocidad_dash = 16000.0
+
+[node name="EnemigoVolador6" parent="." unique_id=995588893 instance=ExtResource("13_k3arf")]
+position = Vector2(3749.9922, -41463)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 20000.0
+
+[node name="EnemigoVolador7" parent="." unique_id=559402392 instance=ExtResource("13_k3arf")]
+position = Vector2(41314, -11880.999)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 20000.0
+
+[node name="EnemigoVolador8" parent="." unique_id=1920235070 instance=ExtResource("13_k3arf")]
+position = Vector2(67845, -10589)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 20000.0
+
+[node name="EnemigoVolador9" parent="." unique_id=878867707 instance=ExtResource("13_k3arf")]
+position = Vector2(88153, -29136.998)
+scale = Vector2(100, 100)
+velocidad = 8000.0
+distancia_deteccion = 20000.0
