@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cx6sg2a8boa2"]
+
+[ext_resource type="Script" uid="uid://dmjo776yyu8fp" path="res://Escenas/pinchos.gd" id="1_nev1t"]
+[ext_resource type="Texture2D" uid="uid://cy67xqprb8b4r" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/38_sin_título-removebg-preview.png" id="2_7l2t7"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_68ayq"]
+radius = 9.0
+height = 18.0
+
+[node name="PinchosDeMetal" type="Area2D" unique_id=104306302]
+collision_mask = 2
+script = ExtResource("1_nev1t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1332643913]
+position = Vector2(10, 13)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_68ayq")
+
+[node name="38SinTítuloRemovebgPreview" type="Sprite2D" parent="." unique_id=661376003]
+position = Vector2(10.000001, 8.999999)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_7l2t7")

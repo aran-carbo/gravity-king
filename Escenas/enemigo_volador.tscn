@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cev8mi0cbjn5a"]
 
 [ext_resource type="Script" uid="uid://b78231rrnyisy" path="res://Escenas/enemigo_volador.gd" id="1_yt468"]
-[ext_resource type="Texture2D" uid="uid://ddeh5ni3q50uy" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_0 (1) (1).png" id="2_selw4"]
-[ext_resource type="Texture2D" uid="uid://b4mw414iq83u8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_1 (2).png" id="3_7nydo"]
-[ext_resource type="Texture2D" uid="uid://bqndn2w31xouo" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_2 (1) (1).png" id="4_dlwyb"]
-[ext_resource type="Texture2D" uid="uid://dkocbbgcl63u3" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_3 (1) (1).png" id="5_a0p7c"]
+[ext_resource type="Texture2D" uid="uid://bsovtvk70oix1" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_0 (1) (1)_Nero_AI_Background_Remover_transparent.png" id="2_selw4"]
+[ext_resource type="Texture2D" uid="uid://b0c8rtto253h4" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_1 (5)_Nero_AI_Background_Remover_transparent.png" id="3_7nydo"]
+[ext_resource type="Texture2D" uid="uid://8auygevuk1mx" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_2 (1) (1)_Nero_AI_Background_Remover_transparent.png" id="4_dlwyb"]
+[ext_resource type="Texture2D" uid="uid://bd4k3ak4vbt7d" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_3__3_-removebg-preview.png" id="5_a0p7c"]
 [ext_resource type="Texture2D" uid="uid://c5gdm41i2jav8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_4 (1) (1).png" id="6_ofxie"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ue6g1"]
@@ -73,4 +73,5 @@ shape = SubResource("CapsuleShape2D_hbveu")
 position = Vector2(14, 0)
 scale = Vector2(0.1, 0.1)
 sprite_frames = SubResource("SpriteFrames_nxta1")
-frame_progress = 0.65479803
+autoplay = "default"
+frame_progress = 0.6518933

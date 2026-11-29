@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="11_3af43"]
 [ext_resource type="PackedScene" uid="uid://bug3s7y1mpqvt" path="res://Escenas/enemigo_caminador.tscn" id="12_acch5"]
 [ext_resource type="PackedScene" uid="uid://vc3w6381ff5u" path="res://Escenas/Player.tscn" id="13_acch5"]
+[ext_resource type="PackedScene" uid="uid://d0knrb1c6rgjm" path="res://Escenas/puerta.tscn" id="14_426cs"]
+[ext_resource type="PackedScene" uid="uid://se48e0255gm8" path="res://Escenas/portal_nivel.tscn" id="15_co3a4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e7l3j"]
 texture = ExtResource("1_sisgo")
@@ -93,10 +95,11 @@ tile_map_data = PackedByteArray("AAADAOb/BAAAAAAAAAACAOb/BAAAAAAAAAABAOb/BAAAAAA
 tile_set = SubResource("TileSet_765lv")
 
 [node name="EnemigoVolador2" parent="." unique_id=995588893 instance=ExtResource("11_3af43")]
-position = Vector2(50350, 3718)
+position = Vector2(50029, 3237)
 scale = Vector2(100, 100)
 velocidad = 8000.0
 distancia_deteccion = 20000.0
+fuerza_rebote_choque = 24000.0
 
 [node name="EnemigoCaminador2" parent="." unique_id=482571977 instance=ExtResource("12_acch5")]
 position = Vector2(94307, 3789)
@@ -113,6 +116,8 @@ distancia = 150000.0
 [node name="Player" parent="." unique_id=1114720270 instance=ExtResource("13_acch5")]
 position = Vector2(1823, 3986)
 scale = Vector2(100, 100)
+fuerza_retroceso_x = 18000.0
+fuerza_retroceso_y = 1600.0
 tiempo_aturdimiento = 0.0
 fuerza_salto = 15000.0
 velocidad_dash = 16000.0
@@ -126,3 +131,27 @@ distancia_deteccion = 20000.0
 [node name="EnemigoVolador" parent="." unique_id=2090775081 instance=ExtResource("11_3af43")]
 
 [node name="EnemigoVolador3" parent="." unique_id=553901979 instance=ExtResource("11_3af43")]
+fuerza_rebote_choque = 24000.0
+
+[node name="Puerta" parent="." unique_id=253553658 node_paths=PackedStringArray("enemigos") instance=ExtResource("14_426cs")]
+position = Vector2(69937.01, 13820)
+scale = Vector2(7, 7)
+enemigos = [NodePath("../EnemigoVolador2")]
+
+[node name="Puerta2" parent="." unique_id=1141977300 node_paths=PackedStringArray("enemigos") instance=ExtResource("14_426cs")]
+position = Vector2(139203.02, -4631)
+scale = Vector2(7, 7)
+enemigos = [NodePath("../EnemigoCaminador3"), NodePath("../EnemigoVolador4")]
+
+[node name="PortalNivel" parent="." unique_id=1704081572 instance=ExtResource("15_co3a4")]
+position = Vector2(156371, -4288)
+scale = Vector2(100, 100)
+siguiente_nivel = "uid://xkjtar13jx03"
+
+[node name="Label3" type="Label" parent="." unique_id=406339790]
+offset_left = 92950.0
+offset_top = -4831.0
+offset_right = 101217.0
+offset_bottom = -3329.0
+theme_override_font_sizes/font_size = 1000
+text = "Press \"S\" to heal "

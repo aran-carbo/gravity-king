@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://0tfurbf6renn"]
+
+[ext_resource type="Script" uid="uid://c441danbhef7n" path="res://enemigo_torreta_triple.gd" id="1_8falw"]
+[ext_resource type="Texture2D" uid="uid://ca6kldyj1rcvm" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/mawlek-incubador-hollow-knight-removebg-preview.png" id="2_ihxpe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nxta1"]
+radius = 7.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1p0dn"]
+radius = 7.0
+
+[node name="EnemigoTorretaTriple" type="StaticBody2D" unique_id=1761054964]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_8falw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=255514679]
+shape = SubResource("CircleShape2D_nxta1")
+
+[node name="MawlekIncubadorHollowKnightRemovebgPreview" type="Sprite2D" parent="." unique_id=1877342982]
+position = Vector2(7.6293945e-06, -0.9999962)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_ihxpe")
+
+[node name="Hurtox" type="Area2D" parent="." unique_id=1776420289]
+collision_layer = 4
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtox" unique_id=1172820990]
+shape = SubResource("CircleShape2D_1p0dn")

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://f6ojkoyhhvcw"]
+
+[ext_resource type="Script" uid="uid://dmp78tu1h4ahl" path="res://Escenas/menu_pausa.gd" id="1_vhfbk"]
+
+[node name="MenuPausa" type="CanvasLayer" unique_id=955743751]
+process_mode = 3
+layer = 10
+script = ExtResource("1_vhfbk")
+ruta_menu_principal = "uid://bm2m0ftb02ao1"
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=1943627491]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="PanelPausa" type="PanelContainer" parent="." unique_id=659282466]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -109.0
+offset_top = -135.0
+offset_right = 109.0
+offset_bottom = 135.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelPausa" unique_id=805376965]
+layout_mode = 2
+
+[node name="TituloAjustes" type="Label" parent="PanelPausa/VBoxContainer" unique_id=2129371576]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "      Settings"
+
+[node name="LabelVolumen" type="Label" parent="PanelPausa/VBoxContainer" unique_id=1338875123]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = " Volume"
+
+[node name="SliderVolumen" type="HSlider" parent="PanelPausa/VBoxContainer" unique_id=1023621923]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="CheckPantallaCompleta" type="CheckButton" parent="PanelPausa/VBoxContainer" unique_id=867951388]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Fusll screen"
+
+[node name="BotonReanudar" type="Button" parent="PanelPausa/VBoxContainer" unique_id=721886309]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Continue"
+
+[node name="BotonMenu" type="Button" parent="PanelPausa/VBoxContainer" unique_id=1923766271]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Exit"

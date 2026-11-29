@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ddyb8m0ych7nl"]
+
+[ext_resource type="AudioStream" uid="uid://bebi5k2cf8go2" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/beneath-the-stone-veins_X4bke7Wz.mp3" id="1_101dd"]
+
+[node name="Musica" type="AudioStreamPlayer" unique_id=971702407]
+process_mode = 3
+stream = ExtResource("1_101dd")
+autoplay = true

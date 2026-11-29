@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bebi5k2cf8go2"
+path="res://.godot/imported/beneath-the-stone-veins_X4bke7Wz.mp3-4c40bebe65afede0281a63a547cfa120.mp3str"
+
+[deps]
+
+source_file="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/beneath-the-stone-veins_X4bke7Wz.mp3"
+dest_files=["res://.godot/imported/beneath-the-stone-veins_X4bke7Wz.mp3-4c40bebe65afede0281a63a547cfa120.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

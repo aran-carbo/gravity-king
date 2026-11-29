@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://bm2m0ftb02ao1"]
+
+[ext_resource type="Script" uid="uid://cedfm3lf4qwyt" path="res://menu_principal.gd" id="1_xv3xs"]
+
+[node name="MenuPrincipal" type="Control" unique_id=1521349277]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xv3xs")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1836536578]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MenuBotones" type="VBoxContainer" parent="." unique_id=1328803068]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -149.0
+offset_top = -80.0
+offset_right = 149.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Titulo" type="Label" parent="MenuBotones" unique_id=640104603]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.27450982, 0.7647059, 0.27450982, 1)
+theme_override_colors/font_shadow_color = Color(18.713, 18.185, 2.889, 1)
+theme_override_font_sizes/font_size = 100
+text = "Shiftland"
+
+[node name="BotonContinuar" type="Button" parent="MenuBotones" unique_id=113860602]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Continue"
+
+[node name="BotonNuevaPartida" type="Button" parent="MenuBotones" unique_id=397199008]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "New Game"
+
+[node name="BotonAjustes" type="Button" parent="MenuBotones" unique_id=1999632897]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Settings"
+
+[node name="PanelAjustes" type="PanelContainer" parent="." unique_id=658656941]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.5
+offset_top = -52.5
+offset_right = 69.5
+offset_bottom = 52.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelAjustes" unique_id=1570636291]
+layout_mode = 2
+
+[node name="TituloAjustes" type="Label" parent="PanelAjustes/VBoxContainer" unique_id=566513156]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "      Settings"
+
+[node name="LabelVolumen" type="Label" parent="PanelAjustes/VBoxContainer" unique_id=1714261626]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = " Volume"
+
+[node name="SliderVolumen" type="HSlider" parent="PanelAjustes/VBoxContainer" unique_id=2099196123]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="CheckPantallaCompleta" type="CheckButton" parent="PanelAjustes/VBoxContainer" unique_id=1224955505]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Fullscreen"
+
+[node name="BotonControles" type="Button" parent="PanelAjustes/VBoxContainer" unique_id=1327433247]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Controls"
+
+[node name="BotonVolver" type="Button" parent="PanelAjustes/VBoxContainer" unique_id=1809468556]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Return"

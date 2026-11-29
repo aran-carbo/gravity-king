@@ -11,13 +11,16 @@ config_version=5
 [application]
 
 config/name="Godot Game 1"
-run/main_scene="uid://brn7tar22mpyl"
+run/main_scene="uid://bm2m0ftb02ao1"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
 
 DatosJuego="*uid://bvqma8ec3nere"
+Guardado="*uid://dte4b8jfag7g1"
+MenuPausa="*uid://f6ojkoyhhvcw"
+Musica="*uid://ddyb8m0ych7nl"
 
 [display]
 
