@@ -1,7 +1,17 @@
 [gd_scene format=3 uid="uid://bug3s7y1mpqvt"]
 
-[ext_resource type="Texture2D" uid="uid://dfbh3x1kb0dm0" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/p15_frame0 (2) (2).png" id="1_c7h8s"]
 [ext_resource type="Script" uid="uid://832ijddtbx8t" path="res://Escenas/enemigo_caminador.gd" id="1_spfcs"]
+[ext_resource type="Texture2D" uid="uid://c7ugo558wgd54" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_00_delay-0.08s.png" id="2_7un56"]
+[ext_resource type="Texture2D" uid="uid://dgc1rb6b5h2lr" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_01_delay-0.09s.png" id="3_sgkyu"]
+[ext_resource type="Texture2D" uid="uid://ditklwgyghpa3" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_02_delay-0.08s.png" id="4_80814"]
+[ext_resource type="Texture2D" uid="uid://mxox4ceu1mwl" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_03_delay-0.08s.png" id="5_hgx0p"]
+[ext_resource type="Texture2D" uid="uid://by0x8qpxir7jc" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_04_delay-0.09s.png" id="6_3gk2o"]
+[ext_resource type="Texture2D" uid="uid://31quftayrhyn" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_05_delay-0.08s.png" id="7_gw0te"]
+[ext_resource type="Texture2D" uid="uid://cld8s16neu4x8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_06_delay-0.08s.png" id="8_k7l32"]
+[ext_resource type="Texture2D" uid="uid://bq6skc4q3n8sc" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_07_delay-0.09s.png" id="9_t1kaw"]
+[ext_resource type="Texture2D" uid="uid://dk0f6vjy8ldbp" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_08_delay-0.08s.png" id="10_s0hv8"]
+[ext_resource type="Texture2D" uid="uid://bioem3qd8fatj" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_09_delay-0.08s.png" id="11_o6wd6"]
+[ext_resource type="Texture2D" uid="uid://7fnx3reyufj0" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_3/Attack/frame_10_delay-0.08s.png" id="12_yo8qa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1p0dn"]
 size = Vector2(36, 6)
@@ -9,9 +19,51 @@ size = Vector2(36, 6)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nxta1"]
 size = Vector2(38.25, 6.5)
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_1p0dn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_7un56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sgkyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_80814")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hgx0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3gk2o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gw0te")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k7l32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_t1kaw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_s0hv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_o6wd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yo8qa")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
 [node name="EnemigoCaminador" type="CharacterBody2D" unique_id=482571977]
 position = Vector2(0, -17)
 collision_layer = 4
+collision_mask = 129
 script = ExtResource("1_spfcs")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=134239773]
@@ -26,7 +78,8 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDano" unique_id=1219431282]
 shape = SubResource("RectangleShape2D_nxta1")
 
-[node name="P15Frame0(2)(2)" type="Sprite2D" parent="." unique_id=510576682]
-position = Vector2(7, 23)
+[node name="P15Frame0(2)(2)" type="AnimatedSprite2D" parent="." unique_id=2094826244]
+position = Vector2(-5.999999, 19)
 scale = Vector2(0.1, 0.1)
-texture = ExtResource("1_c7h8s")
+sprite_frames = SubResource("SpriteFrames_1p0dn")
+frame_progress = 0.69518965

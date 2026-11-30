@@ -1,10 +1,57 @@
 [gd_scene format=3 uid="uid://0tfurbf6renn"]
 
 [ext_resource type="Script" uid="uid://c441danbhef7n" path="res://enemigo_torreta_triple.gd" id="1_8falw"]
-[ext_resource type="Texture2D" uid="uid://ca6kldyj1rcvm" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/mawlek-incubador-hollow-knight-removebg-preview.png" id="2_ihxpe"]
+[ext_resource type="Texture2D" uid="uid://bv7g80pdqx8f0" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_00_delay-0.1s.png" id="2_4uw6c"]
+[ext_resource type="Texture2D" uid="uid://b15boulclqm2m" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_01_delay-0.1s.png" id="3_il0o0"]
+[ext_resource type="Texture2D" uid="uid://h8qqnfno5xr4" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_02_delay-0.1s.png" id="4_tb5cw"]
+[ext_resource type="Texture2D" uid="uid://cs3jo3ulepota" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_03_delay-0.1s.png" id="5_x0s44"]
+[ext_resource type="Texture2D" uid="uid://c5thaadnx1fav" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_04_delay-0.1s.png" id="6_enjh7"]
+[ext_resource type="Texture2D" uid="uid://d0t8mcrqwbagx" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_05_delay-0.1s.png" id="7_epeyw"]
+[ext_resource type="Texture2D" uid="uid://dexmtumsyi2m6" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_06_delay-0.1s.png" id="8_7bjcp"]
+[ext_resource type="Texture2D" uid="uid://bup8nubc2di4e" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_07_delay-0.1s.png" id="9_yqmxp"]
+[ext_resource type="Texture2D" uid="uid://dlw1j7tncwq0l" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_08_delay-0.1s.png" id="10_8dw8i"]
+[ext_resource type="Texture2D" uid="uid://b0616a3qhtn63" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Idle/frame_09_delay-0.1s.png" id="11_voian"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_nxta1"]
 radius = 7.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1p0dn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4uw6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_il0o0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tb5cw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_x0s44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_enjh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_epeyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7bjcp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_yqmxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_8dw8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_voian")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1p0dn"]
 radius = 7.0
@@ -17,10 +64,11 @@ script = ExtResource("1_8falw")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=255514679]
 shape = SubResource("CircleShape2D_nxta1")
 
-[node name="MawlekIncubadorHollowKnightRemovebgPreview" type="Sprite2D" parent="." unique_id=1877342982]
-position = Vector2(7.6293945e-06, -0.9999962)
+[node name="MawlekIncubadorHollowKnightRemovebgPreview" type="AnimatedSprite2D" parent="." unique_id=1355432963]
+position = Vector2(-4.9999995, 1.0000002)
 scale = Vector2(0.05, 0.05)
-texture = ExtResource("2_ihxpe")
+sprite_frames = SubResource("SpriteFrames_1p0dn")
+autoplay = "default"
 
 [node name="Hurtox" type="Area2D" parent="." unique_id=1776420289]
 collision_layer = 4

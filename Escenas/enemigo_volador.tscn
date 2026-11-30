@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cev8mi0cbjn5a"]
 
 [ext_resource type="Script" uid="uid://b78231rrnyisy" path="res://Escenas/enemigo_volador.gd" id="1_yt468"]
-[ext_resource type="Texture2D" uid="uid://bsovtvk70oix1" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_0 (1) (1)_Nero_AI_Background_Remover_transparent.png" id="2_selw4"]
-[ext_resource type="Texture2D" uid="uid://b0c8rtto253h4" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_1 (5)_Nero_AI_Background_Remover_transparent.png" id="3_7nydo"]
-[ext_resource type="Texture2D" uid="uid://8auygevuk1mx" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_2 (1) (1)_Nero_AI_Background_Remover_transparent.png" id="4_dlwyb"]
-[ext_resource type="Texture2D" uid="uid://bd4k3ak4vbt7d" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_3__3_-removebg-preview.png" id="5_a0p7c"]
-[ext_resource type="Texture2D" uid="uid://c5gdm41i2jav8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/p4_4 (1) (1).png" id="6_ofxie"]
+[ext_resource type="Texture2D" uid="uid://bho44qlnn1c23" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Walk/frame_0_delay-0.08s.png" id="2_selw4"]
+[ext_resource type="Texture2D" uid="uid://ch8qnphup72qq" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Walk/frame_1_delay-0.09s.png" id="3_7nydo"]
+[ext_resource type="Texture2D" uid="uid://dqfxgqy07wt66" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Walk/frame_2_delay-0.08s.png" id="4_dlwyb"]
+[ext_resource type="Texture2D" uid="uid://c2j2ns1ksub5s" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Walk/frame_3_delay-0.08s.png" id="5_a0p7c"]
+[ext_resource type="Texture2D" uid="uid://bio1w7hsix02s" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Walk/frame_4_delay-0.08s.png" id="6_ofxie"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ue6g1"]
 radius = 6.0
@@ -70,7 +70,7 @@ collision_mask = 2
 shape = SubResource("CapsuleShape2D_hbveu")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1715637056]
-position = Vector2(14, 0)
+position = Vector2(-2.9999998, -0.99999994)
 scale = Vector2(0.1, 0.1)
 sprite_frames = SubResource("SpriteFrames_nxta1")
 autoplay = "default"

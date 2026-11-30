@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var velocidad: float = 100.0
-@export var distancia: float = 150.0
+@export var distancia: float = 1500000000.0
 @export var vidas: int = 2
 @export var dano_al_jugador: int = 1
 

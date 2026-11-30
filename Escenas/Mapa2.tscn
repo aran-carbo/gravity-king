@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://d080rl12cj56c" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/18 sin título2.png" id="4_k7dhe"]
 [ext_resource type="PackedScene" uid="uid://et1epp5ot2lb" path="res://Escenas/pinchos.tscn" id="5_nq4i0"]
 [ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="6_lvnk3"]
-[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://enemigo_torreta.tscn" id="7_j6wwq"]
+[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://Escenas/enemigo_torreta.tscn" id="7_j6wwq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nxta1"]
 size = Vector2(199, 47)

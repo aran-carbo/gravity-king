@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://03lrfcaydkqq"]
+
+[ext_resource type="Script" uid="uid://cw38gys2asus5" path="res://enemigo_torreta.gd" id="1_dkneq"]
+[ext_resource type="PackedScene" uid="uid://wxyw1ci4xr7n" path="res://proyectil.tscn" id="2_svlwx"]
+[ext_resource type="Texture2D" uid="uid://b0rqjoh3syi7w" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_00_delay-0.1s.png" id="3_xw5yd"]
+[ext_resource type="Texture2D" uid="uid://bsjypwrs8rfwx" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_01_delay-0.1s.png" id="4_ej5h0"]
+[ext_resource type="Texture2D" uid="uid://cj5mb63w1c6h2" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_02_delay-0.1s.png" id="5_43gvf"]
+[ext_resource type="Texture2D" uid="uid://dbxxqilq8yl71" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_03_delay-0.1s.png" id="6_mnknn"]
+[ext_resource type="Texture2D" uid="uid://c1b16m5jgctkf" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_04_delay-0.1s.png" id="7_sviep"]
+[ext_resource type="Texture2D" uid="uid://rwx8yjyf0xrg" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_05_delay-0.1s.png" id="8_ooym3"]
+[ext_resource type="Texture2D" uid="uid://da78yialvokqj" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_06_delay-0.1s.png" id="9_k4dcy"]
+[ext_resource type="Texture2D" uid="uid://yucgcemewow8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_07_delay-0.1s.png" id="10_hwb8f"]
+[ext_resource type="Texture2D" uid="uid://byciwidadtshy" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_08_delay-0.1s.png" id="11_wox7s"]
+[ext_resource type="Texture2D" uid="uid://bmki4rr1osog3" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/frame_09_delay-0.1s.png" id="12_0clmf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nxta1"]
+radius = 9.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1p0dn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_xw5yd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ej5h0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_43gvf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mnknn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_sviep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ooym3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_k4dcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_hwb8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wox7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0clmf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1p0dn"]
+radius = 9.0
+
+[node name="EnemigoTorreta" type="StaticBody2D" unique_id=1761054964]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_dkneq")
+escena_proyectil = ExtResource("2_svlwx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=255514679]
+shape = SubResource("CircleShape2D_nxta1")
+
+[node name="Vok4Rbt88v251Photoroom" type="AnimatedSprite2D" parent="." unique_id=1569784673]
+position = Vector2(-5.999999, 0.99999994)
+scale = Vector2(0.05, 0.05)
+sprite_frames = SubResource("SpriteFrames_1p0dn")
+autoplay = "default"
+frame = 2
+frame_progress = 0.8804466
+
+[node name="Hurtox" type="Area2D" parent="." unique_id=1776420289]
+collision_layer = 4
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtox" unique_id=1172820990]
+shape = SubResource("CircleShape2D_1p0dn")

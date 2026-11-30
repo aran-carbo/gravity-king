@@ -90,11 +90,6 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "Fullscreen"
 
-[node name="BotonControles" type="Button" parent="PanelAjustes/VBoxContainer" unique_id=1327433247]
-layout_mode = 2
-theme_override_font_sizes/font_size = 30
-text = "Controls"
-
 [node name="BotonVolver" type="Button" parent="PanelAjustes/VBoxContainer" unique_id=1809468556]
 layout_mode = 2
 theme_override_font_sizes/font_size = 30

@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://d080rl12cj56c" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/18 sin título2.png" id="3_habko"]
 [ext_resource type="Texture2D" uid="uid://dgsafiribpcs7" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/20 sin título (1).png" id="4_3db5g"]
 [ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="6_1p004"]
-[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://enemigo_torreta.tscn" id="7_h5d8a"]
+[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://Escenas/enemigo_torreta.tscn" id="7_h5d8a"]
 [ext_resource type="Texture2D" uid="uid://r1u3uid6of2y" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/18 sin título (2).png" id="8_7njfp"]
 [ext_resource type="Texture2D" uid="uid://c0wp0wls0ukpg" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/18 sin título3.png" id="9_bi4ho"]
 

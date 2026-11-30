@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://0j6k4204xxwn" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1).png" id="8_lgsnu"]
 [ext_resource type="Texture2D" uid="uid://bvvqiqf67xhti" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1) (1).png" id="9_wjitx"]
 [ext_resource type="Texture2D" uid="uid://b7k8bubwk7o63" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/33 sin título4 (1) (1) (3).png" id="10_ygtld"]
-[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://enemigo_torreta.tscn" id="11_o2vbx"]
+[ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://Escenas/enemigo_torreta.tscn" id="11_o2vbx"]
 [ext_resource type="PackedScene" uid="uid://bug3s7y1mpqvt" path="res://Escenas/enemigo_caminador.tscn" id="12_81nrx"]
 [ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="13_pgu27"]
 [ext_resource type="PackedScene" uid="uid://et1epp5ot2lb" path="res://Escenas/pinchos.tscn" id="14_lgsnu"]
@@ -181,7 +181,6 @@ scale = Vector2(100, 100)
 [node name="Player" parent="." unique_id=1114720270 instance=ExtResource("15_81nrx")]
 position = Vector2(5704, 5635)
 scale = Vector2(100, 100)
-tiempo_aturdimiento = 0.0
 fuerza_salto = 15000.0
 velocidad_dash = 16000.0
 

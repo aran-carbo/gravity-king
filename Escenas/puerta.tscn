@@ -1,18 +1,20 @@
 [gd_scene format=3 uid="uid://d0knrb1c6rgjm"]
 
-[ext_resource type="Texture2D" uid="uid://cv0sj44anlu2u" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/puerta-gris-puerta-barreras-representada-entorno-aislado-color-blanco-puro_594417-7279-Photoroom.png" id="1_cydqo"]
 [ext_resource type="Script" uid="uid://b3ae45xbavyuo" path="res://Escenas/puerta.gd" id="1_ylh6m"]
+[ext_resource type="Texture2D" uid="uid://cq6jr85gou8h1" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_4/Attack/41 sin título (1) (1).png" id="2_ylh6m"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1p0dn"]
-size = Vector2(164, 642.5)
+size = Vector2(67, 642.5)
 
 [node name="Puerta" type="StaticBody2D" unique_id=253553658]
 script = ExtResource("1_ylh6m")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1793155897]
-position = Vector2(13, 57.75)
+position = Vector2(-28.5, 57.75)
 shape = SubResource("RectangleShape2D_1p0dn")
 
-[node name="PuertaGrisPuertaBarrerasRepresentadaEntornoAisladoColorBlancoPuro5944177279Photoroom" type="Sprite2D" parent="." unique_id=499655903]
-position = Vector2(68, 74)
-texture = ExtResource("1_cydqo")
+[node name="41SinTítulo(1)(1)" type="Sprite2D" parent="." unique_id=1696480636]
+position = Vector2(-26, 74)
+rotation = 0.07853982
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ylh6m")

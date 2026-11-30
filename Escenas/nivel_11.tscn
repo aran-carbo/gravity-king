@@ -16522,7 +16522,6 @@ tile_set = SubResource("TileSet_a0js2")
 [node name="Player" parent="." unique_id=1114720270 instance=ExtResource("2_8i0xj")]
 position = Vector2(-57810, -5017.9995)
 scale = Vector2(100, 100)
-tiempo_aturdimiento = 0.0
 fuerza_salto = 20000.0
 velocidad_dash = 16000.0
 
@@ -16534,7 +16533,7 @@ tiempo_entre_saltos = 0.0
 vidas = 6
 
 [node name="EnemigoTorretaTriple" parent="." unique_id=1761054964 instance=ExtResource("5_fuxtb")]
-position = Vector2(81401, -21810)
+position = Vector2(81160.01, -21810)
 scale = Vector2(150, 150)
 escena_proyectil = ExtResource("6_j4heb")
 
@@ -16546,7 +16545,8 @@ tiempo_entre_saltos = 0.0
 vidas = 6
 
 [node name="EnemigoTorretaTriple2" parent="." unique_id=94260263 instance=ExtResource("5_fuxtb")]
-position = Vector2(101280, -22075.002)
+position = Vector2(101581.01, -21473.002)
+rotation = -1.7889625
 scale = Vector2(150, 150)
 escena_proyectil = ExtResource("6_j4heb")
 

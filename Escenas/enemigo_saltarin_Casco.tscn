@@ -1,8 +1,167 @@
 [gd_scene format=3 uid="uid://clonsmwi5oy5i"]
 
 [ext_resource type="Script" uid="uid://b0x8tp1vj4lel" path="res://Escenas/enemigo_saltarin.gd" id="1_jw2ah"]
-[ext_resource type="Texture2D" uid="uid://csma8y12rmemm" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/B_Hardbone_Hopper.png" id="2_2fwe3"]
-[ext_resource type="Texture2D" uid="uid://b1q60onw1bero" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/illustration-of-armor-helmet-vector-Photoroom.png" id="3_tieys"]
+[ext_resource type="Texture2D" uid="uid://d4c4vjmi0c8r3" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_00_delay-0.1s.png" id="2_p1od1"]
+[ext_resource type="Texture2D" uid="uid://bjfxp5ihhibde" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_01_delay-0.1s.png" id="3_mdo07"]
+[ext_resource type="Texture2D" uid="uid://oi83oj7d7qh" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_02_delay-0.1s.png" id="4_g1s30"]
+[ext_resource type="Texture2D" uid="uid://bf8ftpar12blj" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_03_delay-0.1s.png" id="5_s5kh0"]
+[ext_resource type="Texture2D" uid="uid://c7h1cjfh61x1g" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_04_delay-0.1s.png" id="6_a6l54"]
+[ext_resource type="Texture2D" uid="uid://bskcqw5bmb7vd" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_05_delay-0.1s.png" id="7_6nnuh"]
+[ext_resource type="Texture2D" uid="uid://cwdxnvyggbnry" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_06_delay-0.1s.png" id="8_vy1ue"]
+[ext_resource type="Texture2D" uid="uid://b1guxrufikbxs" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_07_delay-0.1s.png" id="9_mk4no"]
+[ext_resource type="Texture2D" uid="uid://bcgffay8djys0" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_08_delay-0.1s.png" id="10_dsvqb"]
+[ext_resource type="Texture2D" uid="uid://c3g07ftprmkw5" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_09_delay-0.1s.png" id="11_cq6ph"]
+[ext_resource type="Texture2D" uid="uid://ceh70ybc0tlqa" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_10_delay-0.1s.png" id="12_undex"]
+[ext_resource type="Texture2D" uid="uid://bdiubf1wblaqj" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_11_delay-0.1s.png" id="13_6prcq"]
+[ext_resource type="Texture2D" uid="uid://dmtnav0wikys2" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_12_delay-0.1s.png" id="14_ame02"]
+[ext_resource type="Texture2D" uid="uid://dj2fbnde5jf81" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_13_delay-0.1s.png" id="15_inaye"]
+[ext_resource type="Texture2D" uid="uid://bgsuqno4qj7bx" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_14_delay-0.1s.png" id="16_48s3h"]
+[ext_resource type="Texture2D" uid="uid://r63ixmpggnp7" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_15_delay-0.1s.png" id="17_tvptu"]
+[ext_resource type="Texture2D" uid="uid://b86ayb760gp46" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_16_delay-0.1s.png" id="18_n7itb"]
+[ext_resource type="Texture2D" uid="uid://bwjqvivtnoqdn" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_17_delay-0.1s.png" id="19_yw8se"]
+[ext_resource type="Texture2D" uid="uid://dvhc44htkbs0q" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_18_delay-0.1s.png" id="20_1skmo"]
+[ext_resource type="Texture2D" uid="uid://4cyrii43ncas" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_19_delay-0.1s.png" id="21_b4vyl"]
+[ext_resource type="Texture2D" uid="uid://bk4cqyeetrp3p" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_20_delay-0.1s.png" id="22_swxe3"]
+[ext_resource type="Texture2D" uid="uid://bvjwv26hbwfsc" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_21_delay-0.1s.png" id="23_trltm"]
+[ext_resource type="Texture2D" uid="uid://dggs6lffj72lm" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_22_delay-0.1s.png" id="24_cdkli"]
+[ext_resource type="Texture2D" uid="uid://dipq2kvcy38eu" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_23_delay-0.1s.png" id="25_r5ecx"]
+[ext_resource type="Texture2D" uid="uid://3kwolp5wlody" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_24_delay-0.1s.png" id="26_1v3pe"]
+[ext_resource type="Texture2D" uid="uid://bbd6h4aymwvs0" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_25_delay-0.1s.png" id="27_ne700"]
+[ext_resource type="Texture2D" uid="uid://ccng20nvm2gn8" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_26_delay-0.1s.png" id="28_7v37q"]
+[ext_resource type="Texture2D" uid="uid://bd4bmw4subxlx" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_27_delay-0.1s.png" id="29_tepum"]
+[ext_resource type="Texture2D" uid="uid://ew6gy5noyf5c" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_28_delay-0.1s.png" id="30_gydun"]
+[ext_resource type="Texture2D" uid="uid://bk0ll8ewooodk" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_29_delay-0.1s.png" id="31_jut50"]
+[ext_resource type="Texture2D" uid="uid://cg1h7jt37ywyn" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_30_delay-0.1s.png" id="32_7d4yo"]
+[ext_resource type="Texture2D" uid="uid://dcyiiuju6enlj" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_31_delay-0.1s.png" id="33_i2qwo"]
+[ext_resource type="Texture2D" uid="uid://bsxarhkxfm8dg" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_32_delay-0.1s.png" id="34_lwkfd"]
+[ext_resource type="Texture2D" uid="uid://dqwtm4guqrfhv" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_33_delay-0.1s.png" id="35_73img"]
+[ext_resource type="Texture2D" uid="uid://yxbtufn5t23t" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_34_delay-0.1s.png" id="36_yi6jh"]
+[ext_resource type="Texture2D" uid="uid://byxulrd7l2nxl" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_35_delay-0.1s.png" id="37_1e3kv"]
+[ext_resource type="Texture2D" uid="uid://iubropfvyrpp" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_36_delay-0.1s.png" id="38_lr1fj"]
+[ext_resource type="Texture2D" uid="uid://bccdhrve6p7mp" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Idle/frame_37_delay-0.1s.png" id="39_5nnp7"]
+[ext_resource type="Texture2D" uid="uid://igfcy8dyok0d" path="res://Escenas/36 sin título (1).png" id="40_7l64a"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_stf0c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_p1od1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mdo07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_g1s30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_s5kh0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_a6l54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6nnuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_vy1ue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mk4no")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_dsvqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_cq6ph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_undex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_6prcq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ame02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_inaye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_48s3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_tvptu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_n7itb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_yw8se")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_1skmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_b4vyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_swxe3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_trltm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_cdkli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_r5ecx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_1v3pe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ne700")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_7v37q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_tepum")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_gydun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_jut50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_7d4yo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_i2qwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_lwkfd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_73img")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_yi6jh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_1e3kv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_lr1fj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_5nnp7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1p0dn"]
 radius = 29.0
@@ -18,12 +177,21 @@ script = ExtResource("1_jw2ah")
 velocidad_salto_x = 7000.0
 fuerza_salto_y = -19500.0
 
+[node name="BHardboneHopper2" type="AnimatedSprite2D" parent="." unique_id=1505182698]
+position = Vector2(-29, 15)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_stf0c")
+autoplay = "default"
+frame_progress = 0.41469237
+
+[node name="36SinTítulo(1)" type="Sprite2D" parent="." unique_id=88415359]
+position = Vector2(1, -22)
+scale = Vector2(0.11494141, 0.118164055)
+texture = ExtResource("40_7l64a")
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=916141459]
 position = Vector2(-2, 19)
 shape = SubResource("CapsuleShape2D_1p0dn")
-
-[node name="BHardboneHopper" type="Sprite2D" parent="." unique_id=956147390]
-texture = ExtResource("2_2fwe3")
 
 [node name="AreaDano" type="Area2D" parent="." unique_id=1001393424]
 collision_mask = 3
@@ -31,8 +199,3 @@ collision_mask = 3
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDano" unique_id=604954202]
 position = Vector2(-3, 6)
 shape = SubResource("CapsuleShape2D_nxta1")
-
-[node name="Casco" type="Sprite2D" parent="." unique_id=2076879995]
-position = Vector2(-10.999999, -69)
-scale = Vector2(0.18, 0.18)
-texture = ExtResource("3_tieys")

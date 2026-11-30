@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://wxyw1ci4xr7n"]
 
 [ext_resource type="Script" uid="uid://c63tclbam58h" path="res://proyectil.gd" id="1_etydj"]
-[ext_resource type="Texture2D" uid="uid://cmu87ntq2xq7o" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/osjDrZ-Photoroom.png" id="2_oby6o"]
+[ext_resource type="Texture2D" uid="uid://qynfjafqrsy1" path="res://Escenas/39 sin título (1).png" id="2_etydj"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_th2v8"]
 radius = 387.50485
@@ -14,7 +14,7 @@ script = ExtResource("1_etydj")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=530102578]
 shape = SubResource("CircleShape2D_th2v8")
 
-[node name="OsjDrZPhotoroom" type="Sprite2D" parent="." unique_id=1412647597]
-position = Vector2(5.9604645e-08, 5.9604645e-08)
-scale = Vector2(5, 5)
-texture = ExtResource("2_oby6o")
+[node name="39SinTítulo(1)" type="Sprite2D" parent="." unique_id=813049490]
+position = Vector2(-82.00001, 49.000008)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_etydj")

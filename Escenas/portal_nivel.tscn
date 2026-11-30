@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://se48e0255gm8"]
 
 [ext_resource type="Script" uid="uid://doub6mw1oning" path="res://portal_nivel.gd" id="1_fmawr"]
-[ext_resource type="Texture2D" uid="uid://cmuyk1sxmt351" path="res://icon.svg" id="2_yck7v"]
+[ext_resource type="Texture2D" uid="uid://bvr7s4xe2opl5" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_2/Squash/41 sin título (2) (1) (1).png" id="2_yck7v"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1p0dn"]
+size = Vector2(8, 26.5)
 
 [node name="PortalNivel" type="Area2D" unique_id=1704081572]
 collision_layer = 2
@@ -13,7 +14,7 @@ script = ExtResource("1_fmawr")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1419611615]
 shape = SubResource("RectangleShape2D_1p0dn")
 
-[node name="Icon" type="Sprite2D" parent="." unique_id=1328563149]
-position = Vector2(2.3841858e-07, -7.1525574e-07)
-scale = Vector2(0.15624999, 0.15624999)
+[node name="41SinTítulo(2)(1)(1)" type="Sprite2D" parent="." unique_id=424525185]
+position = Vector2(-2, -2)
+scale = Vector2(0.04, 0.04)
 texture = ExtResource("2_yck7v")
