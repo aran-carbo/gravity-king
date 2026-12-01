@@ -52,7 +52,7 @@ theme_override_constants/shadow_offset_x = 0
 theme_override_constants/shadow_offset_y = 0
 theme_override_fonts/font = ExtResource("3_qncgo")
 theme_override_font_sizes/font_size = 100
-text = "SHIFTLAND"
+text = "Gravity King"
 
 [node name="BotonContinuar" type="Button" parent="MenuBotones" unique_id=113860602]
 layout_mode = 2
