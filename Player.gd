@@ -64,6 +64,10 @@ var atacando_arriba: bool = false
 
 
 func _ready():
+	# Estos valores se aplican automáticamente a TODOS los niveles al pulsar F5
+	fuerza_salto = 20000.0
+	scale = Vector2(80.0, 80.0)
+	velocidad_dash = 21000.0
 	add_to_group("jugador")
 	ultimo_suelo_seguro = global_position
 	ultima_gravedad_segura = gravedad_invertida
@@ -87,7 +91,6 @@ func _ready():
 	if brazo_quieto:
 		brazo_quieto.visible = true
 	if anim_ataque:
-		anim_ataque.autoplay = ""
 		anim_ataque.stop()
 		anim_ataque.visible = false
 
@@ -224,10 +227,27 @@ func atacar():
 
 	puede_atacar = false
 
+	# Busca la animación lateral y la de ataque hacia arriba dentro de Ataque
+	var anim_lateral := ""
+	var anim_arriba := ""
+	if anim_ataque and anim_ataque.sprite_frames:
+		for nombre in anim_ataque.sprite_frames.get_animation_names():
+			var limpio = nombre.strip_edges().to_lower()
+			if limpio == "ataque_arriba" or "arriba" in limpio:
+				anim_arriba = nombre
+			elif anim_lateral == "" and anim_ataque.sprite_frames.get_frame_count(nombre) > 0:
+				anim_lateral = nombre
+		if anim_lateral == "":
+			anim_lateral = anim_ataque.animation
+
+	var anim_a_reproducir := anim_lateral
+
 	if Input.is_key_pressed(KEY_W):
 		atacando_arriba = true
 		hitbox.scale.x = 1
 		hitbox.rotation = PI / 2.0 if gravedad_invertida else -PI / 2.0
+		if anim_arriba != "":
+			anim_a_reproducir = anim_arriba
 	else:
 		atacando_arriba = false
 		hitbox.rotation = 0.0
@@ -235,14 +255,18 @@ func atacar():
 
 	hitbox_shape.disabled = false
 
-	# Oculta el brazo quieto y muestra el brazo atacando
+	# Oculta el brazo quieto y reproduce la animación completa sin bucle
 	if brazo_quieto:
 		brazo_quieto.visible = false
 	if anim_ataque:
+		if anim_ataque.sprite_frames and anim_ataque.sprite_frames.has_animation(anim_a_reproducir):
+			anim_ataque.sprite_frames.set_animation_loop(anim_a_reproducir, false)
+			anim_ataque.animation = anim_a_reproducir
 		anim_ataque.visible = true
 		anim_ataque.frame = 0
-		anim_ataque.play()
+		anim_ataque.play(anim_a_reproducir)
 
+	# Mantiene el golpe activo durante tiempo_ataque
 	await get_tree().create_timer(tiempo_ataque).timeout
 
 	hitbox_shape.disabled = true
@@ -250,11 +274,14 @@ func atacar():
 	hitbox.scale.x = direccion
 	atacando_arriba = false
 
-	# Oculta el brazo atacando y devuelve el brazo quieto
-	if anim_ataque:
+	# Espera a que la animación llegue a su último fotograma antes de ocultarla
+	if is_instance_valid(anim_ataque) and anim_ataque.is_playing():
+		await anim_ataque.animation_finished
+
+	if is_instance_valid(anim_ataque):
 		anim_ataque.stop()
 		anim_ataque.visible = false
-	if brazo_quieto:
+	if is_instance_valid(brazo_quieto):
 		brazo_quieto.visible = true
 
 	await get_tree().create_timer(max(enfriamiento_ataque - tiempo_ataque, 0.0)).timeout
@@ -356,4 +383,4 @@ func activar_invulnerabilidad():
 func morir():
 	if hud:
 		hud.actualizar_vidas(0, false)
-	get_tree().reload_current_scene()
+	get_tree().reload_current_scene.call_deferred()

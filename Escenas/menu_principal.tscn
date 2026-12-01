@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://bm2m0ftb02ao1"]
 
 [ext_resource type="Script" uid="uid://cedfm3lf4qwyt" path="res://menu_principal.gd" id="1_xv3xs"]
+[ext_resource type="Texture2D" uid="uid://b4yy7np38sax3" path="res://Escenas/43 sin título2.png" id="2_ft1ng"]
+[ext_resource type="FontFile" uid="uid://ceonxfm1qsux2" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/Notable-Regular.ttf" id="3_qncgo"]
 
 [node name="MenuPrincipal" type="Control" unique_id=1521349277]
 layout_mode = 3
@@ -10,6 +12,18 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_xv3xs")
+
+[node name="43SinTítulo2" type="Sprite2D" parent="." unique_id=365338533]
+position = Vector2(897, 354.00003)
+scale = Vector2(0.46660158, 0.44091797)
+texture = ExtResource("2_ft1ng")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=95759993]
+
+[node name="43SinTítulo2" type="Sprite2D" parent="Parallax2D" unique_id=1475338945]
+position = Vector2(398.00003, 268)
+scale = Vector2(0.44218752, 0.40429688)
+texture = ExtResource("2_ft1ng")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1836536578]
 layout_mode = 0
@@ -32,10 +46,13 @@ grow_vertical = 2
 
 [node name="Titulo" type="Label" parent="MenuBotones" unique_id=640104603]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.27450982, 0.7647059, 0.27450982, 1)
-theme_override_colors/font_shadow_color = Color(18.713, 18.185, 2.889, 1)
+theme_override_colors/font_color = Color(0.41334277, 0.46745723, 0.57517254, 1)
+theme_override_colors/font_shadow_color = Color(0.8560673, 0.8560673, 0.85606724, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 0
+theme_override_fonts/font = ExtResource("3_qncgo")
 theme_override_font_sizes/font_size = 100
-text = "Shiftland"
+text = "SHIFTLAND"
 
 [node name="BotonContinuar" type="Button" parent="MenuBotones" unique_id=113860602]
 layout_mode = 2

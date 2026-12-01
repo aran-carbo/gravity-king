@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/beneath-the-stone-veins_X4bke7Wz.mp3-4c40bebe
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://wbjmwtlold8y"]
+
+[ext_resource type="Texture2D" uid="uid://0bu34clmtbvv" path="res://Escenas/31 sin título.png" id="1_m1fg2"]
+
+[node name="Fondo" type="CanvasLayer" unique_id=1654588906]
+layer = -100
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=91288519]
+offset_left = -37.0
+offset_top = -20.0
+offset_right = 1193.0
+offset_bottom = 679.0
+texture = ExtResource("1_m1fg2")
+expand_mode = 1
+stretch_mode = 6

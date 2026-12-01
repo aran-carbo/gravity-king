@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://ddyb8m0ych7nl"]
 
 [ext_resource type="AudioStream" uid="uid://bebi5k2cf8go2" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Mushroom/Mushroom_1/Idle/beneath-the-stone-veins_X4bke7Wz.mp3" id="1_101dd"]
+[ext_resource type="Script" uid="uid://c82lfvjvecm16" path="res://Escenas/musica.gd" id="2_560a4"]
+[ext_resource type="AudioStream" uid="uid://ras1qxox7dtu" path="res://Escenas/epic_musictracks-epic-inspiration-111415-1.mp3" id="3_br6nn"]
 
 [node name="Musica" type="AudioStreamPlayer" unique_id=971702407]
 process_mode = 3
 stream = ExtResource("1_101dd")
 autoplay = true
+script = ExtResource("2_560a4")
+musica_menu = ExtResource("1_101dd")
+musica_niveles = ExtResource("3_br6nn")

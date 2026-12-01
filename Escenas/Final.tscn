@@ -1,5 +1,9 @@
 [gd_scene format=3 uid="uid://bjgqvgxv6rmb6"]
 
+[ext_resource type="Texture2D" uid="uid://b4yy7np38sax3" path="res://Escenas/43 sin título2.png" id="1_g1elr"]
+[ext_resource type="Script" uid="uid://d2snnw5qo60fh" path="res://Escenas/final.gd" id="1_smv60"]
+[ext_resource type="FontFile" uid="uid://ceonxfm1qsux2" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Dash/Notable-Regular.ttf" id="3_3rq7q"]
+
 [node name="Control" type="Control" unique_id=1357366832]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +11,18 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_smv60")
+ruta_menu_principal = "uid://bm2m0ftb02ao1"
+
+[node name="43SinTítulo3" type="Sprite2D" parent="." unique_id=1180645429]
+position = Vector2(881.0001, 259)
+scale = Vector2(0.44218752, 0.40429688)
+texture = ExtResource("1_g1elr")
+
+[node name="43SinTítulo2" type="Sprite2D" parent="." unique_id=1191894110]
+position = Vector2(449.00003, 262)
+scale = Vector2(0.44218752, 0.40429688)
+texture = ExtResource("1_g1elr")
 
 [node name="MenuBotones" type="VBoxContainer" parent="." unique_id=161738237]
 layout_mode = 1
@@ -24,11 +40,22 @@ grow_vertical = 2
 
 [node name="Titulo" type="Label" parent="MenuBotones" unique_id=1140351680]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.9740203, 0.49961472, 0.045571387, 1)
+theme_override_colors/font_color = Color(0.33810002, 0.47299492, 0.69, 1)
 theme_override_colors/font_shadow_color = Color(4.659095, 1.7826077, 1.7826077, 1)
-theme_override_font_sizes/font_size = 100
+theme_override_fonts/font = ExtResource("3_3rq7q")
+theme_override_font_sizes/font_size = 70
 text = "You have 
-complete the game!"
+completed the game!"
+horizontal_alignment = 1
+
+[node name="Titulo2" type="Label" parent="MenuBotones" unique_id=1787226265]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.33810002, 0.47299492, 0.69, 1)
+theme_override_colors/font_shadow_color = Color(4.659095, 1.7826077, 1.7826077, 1)
+theme_override_fonts/font = ExtResource("3_3rq7q")
+theme_override_font_sizes/font_size = 70
+text = "Thank you 
+for playing!"
 horizontal_alignment = 1
 
 [node name="BotonContinuar" type="Button" parent="MenuBotones" unique_id=1952261676]
@@ -36,3 +63,5 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 50
 text = "Return to Menu
 "
+
+[connection signal="pressed" from="MenuBotones/BotonContinuar" to="." method="_on_boton_continuar_pressed"]

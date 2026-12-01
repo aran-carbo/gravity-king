@@ -79,7 +79,16 @@ collision_mask = 2
 shape = SubResource("RectangleShape2D_nxta1")
 
 [node name="P15Frame0(2)(2)" type="AnimatedSprite2D" parent="." unique_id=2094826244]
-position = Vector2(-5.999999, 19)
+position = Vector2(-7, 19)
 scale = Vector2(0.1, 0.1)
 sprite_frames = SubResource("SpriteFrames_1p0dn")
+autoplay = "default"
 frame_progress = 0.69518965
+
+[node name="DetectorDerecha" type="RayCast2D" parent="." unique_id=593053176]
+position = Vector2(17, 10)
+target_position = Vector2(0, 21)
+
+[node name="DetectorIzquierda" type="RayCast2D" parent="." unique_id=118272442]
+position = Vector2(-17, 10)
+target_position = Vector2(0, 21)

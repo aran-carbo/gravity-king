@@ -152,19 +152,19 @@ animations = [{
 "speed": 30.0
 }, {
 "frames": [{
-"duration": 1.0,
+"duration": 0.5,
 "texture": ExtResource("21_6tpbs")
 }, {
-"duration": 1.0,
+"duration": 0.5,
 "texture": ExtResource("22_e8wbe")
 }, {
-"duration": 1.0,
+"duration": 0.5,
 "texture": ExtResource("23_2nyvx")
 }, {
-"duration": 1.0,
+"duration": 0.5,
 "texture": ExtResource("24_y3vq6")
 }, {
-"duration": 1.0,
+"duration": 0.5,
 "texture": ExtResource("25_3ktug")
 }, {
 "duration": 1.0,
@@ -178,6 +178,21 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("29_llvmj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_a745i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_a745i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_a745i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_a745i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_a745i")
 }, {
 "duration": 1.0,
 "texture": ExtResource("30_a745i")
@@ -210,6 +225,7 @@ height = 70.0
 [node name="Player" type="CharacterBody2D" unique_id=1114720270 groups=["jugador"]]
 collision_layer = 2
 script = ExtResource("1_wwpud")
+fuerza_retroceso_x = 2400.0
 velocidad = 8000.0
 fuerza_salto = 2000.0
 gravedad = 40000.0
@@ -232,8 +248,6 @@ texture = ExtResource("11_gl37d")
 position = Vector2(1.0000001, -15)
 scale = Vector2(0.1, 0.1)
 sprite_frames = SubResource("SpriteFrames_nxta1")
-frame = 6
-frame_progress = 0.95143366
 
 [node name="BrazoQuieto" type="Sprite2D" parent="Visual" unique_id=1197016341]
 position = Vector2(6, -14)
