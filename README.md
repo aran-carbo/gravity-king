@@ -4,7 +4,7 @@
 
 # 👑 Gravity King
 
-**Gravity King** is a 2D action platformer made with [Godot Engine](https://godotengine.org/) by a father and son. Run, jump, dash and fight your way through 14 levels, and when the floor isn't enough, **flip gravity** and walk on the ceiling.
+**Gravity King** is a 2D action platformer made with [Godot Engine](https://godotengine.org/) by two friends: Aran and Eric. Run, jump, dash and fight your way through 14 levels, and when the floor isn't enough, **flip gravity** and walk on the ceiling.
 
 <p align="center">
   <img src="docs/Screenshot_01.png" alt="The king in a castle room full of spikes, fighting flying armoured enemies" width="49%">
