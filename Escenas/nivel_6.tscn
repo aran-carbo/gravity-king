@@ -13,7 +13,6 @@
 [ext_resource type="PackedScene" uid="uid://vc3w6381ff5u" path="res://Escenas/Player.tscn" id="10_wq1vp"]
 [ext_resource type="PackedScene" uid="uid://et1epp5ot2lb" path="res://Escenas/pinchos.tscn" id="11_3eoo4"]
 [ext_resource type="PackedScene" uid="uid://cev8mi0cbjn5a" path="res://Escenas/enemigo_volador.tscn" id="12_fxry2"]
-[ext_resource type="Texture2D" uid="uid://dbeeayrxyv0bd" path="res://Assets/Four_Seasons_Platformer_Sprites/Sprites [Enemies]/Balloon/Balloon_1/Idle_1/Idle_1_L_1.png" id="13_ofjbo"]
 [ext_resource type="PackedScene" uid="uid://se48e0255gm8" path="res://Escenas/portal_nivel.tscn" id="16_w3q2l"]
 [ext_resource type="PackedScene" uid="uid://03lrfcaydkqq" path="res://Escenas/enemigo_torreta.tscn" id="17_0glh7"]
 [ext_resource type="PackedScene" uid="uid://bug3s7y1mpqvt" path="res://Escenas/enemigo_caminador.tscn" id="17_pl7j7"]
@@ -220,11 +219,6 @@ scale = Vector2(100, 100)
 position = Vector2(78157.99, -28774.996)
 rotation = 3.1415927
 scale = Vector2(100, 100)
-
-[node name="Idle1L1" type="Sprite2D" parent="." unique_id=1125434180]
-position = Vector2(28645.5, 13217.5)
-scale = Vector2(-0.03125, 76.15625)
-texture = ExtResource("13_ofjbo")
 
 [node name="PortalNivel" parent="." unique_id=1704081572 instance=ExtResource("16_w3q2l")]
 position = Vector2(14651, 2710)

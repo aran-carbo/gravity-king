@@ -107,7 +107,7 @@ scale = Vector2(100, 100)
 texture = ExtResource("13_8cxt2")
 
 [node name="Player" parent="." unique_id=1114720270 instance=ExtResource("14_e7nsn")]
-position = Vector2(-32493, -2350)
+position = Vector2(-35437, -4909.998)
 scale = Vector2(100, 100)
 fuerza_salto = 15000.0
 velocidad_dash = 16000.0

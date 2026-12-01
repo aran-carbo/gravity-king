@@ -148,7 +148,7 @@ tile_map_data = PackedByteArray("AAAAAAEACwAAAAAAAAABAAEACwAAAAAAAAACAAEACwAAAAA
 tile_set = SubResource("TileSet_yxoif")
 
 [node name="Player" parent="." unique_id=1114720270 instance=ExtResource("16_dnhc3")]
-position = Vector2(123530.01, -3132)
+position = Vector2(376, 69.999756)
 scale = Vector2(60, 60)
 fuerza_salto = 20000.0
 velocidad_dash = 16000.0
@@ -403,4 +403,4 @@ vidas = 6
 [node name="Puerta7" parent="." unique_id=850632607 node_paths=PackedStringArray("enemigos") instance=ExtResource("24_forf0")]
 position = Vector2(137318, 11357.999)
 scale = Vector2(7, 7)
-enemigos = [NodePath("../EnemigoTorretaTriple4"), NodePath(""), NodePath("../EnemigoOrbitador6")]
+enemigos = [NodePath("../EnemigoTorretaTriple4"), null, NodePath("../EnemigoOrbitador6")]
