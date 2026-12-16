@@ -168,12 +168,6 @@ scale = Vector2(80, 80)
 fuerza_salto = 20000.0
 velocidad_dash = 16000.0
 
-[node name="EnemigoTorretaTriple3" parent="." unique_id=441299712 instance=ExtResource("17_kb4pt")]
-position = Vector2(88856, -19056)
-rotation = -3.0368729
-scale = Vector2(150, 150)
-escena_proyectil = ExtResource("18_28lyk")
-
 [node name="PinchosDeMetal" parent="." unique_id=104306302 instance=ExtResource("20_8n61p")]
 position = Vector2(77153.99, -24651)
 rotation = -3.1415927
@@ -593,3 +587,9 @@ scale = Vector2(25, 25)
 fuerza_salto_y = -25500.0
 tiempo_entre_saltos = 0.0
 vidas = 6
+
+[node name="EnemigoTorretaTriple4" parent="." unique_id=1695498943 instance=ExtResource("17_kb4pt")]
+position = Vector2(122521, -12071)
+rotation = 0.07853982
+scale = Vector2(148.88, 148.88)
+escena_proyectil = ExtResource("18_28lyk")

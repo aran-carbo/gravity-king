@@ -148,7 +148,7 @@ tile_map_data = PackedByteArray("AAAAAAEACwAAAAAAAAABAAEACwAAAAAAAAACAAEACwAAAAA
 tile_set = SubResource("TileSet_yxoif")
 
 [node name="Player" parent="." unique_id=1114720270 instance=ExtResource("16_dnhc3")]
-position = Vector2(376, 69.999756)
+position = Vector2(3792.0078, -16.999023)
 scale = Vector2(60, 60)
 fuerza_salto = 20000.0
 velocidad_dash = 16000.0
@@ -190,21 +190,8 @@ vida = 5
 radio_orbita = 7500.0
 escena_proyectil = ExtResource("20_h1wto")
 
-[node name="EnemigoOrbitador2" parent="." unique_id=1668949840 instance=ExtResource("20_68gwb")]
-position = Vector2(41031, 5343)
-scale = Vector2(100, 100)
-radio_orbita = 7500.0
-escena_proyectil = ExtResource("20_h1wto")
-
 [node name="EnemigoOrbitador3" parent="." unique_id=369765581 instance=ExtResource("20_68gwb")]
 position = Vector2(73219, -137)
-scale = Vector2(100, 100)
-vida = 5
-radio_orbita = 8500.0
-escena_proyectil = ExtResource("20_h1wto")
-
-[node name="EnemigoOrbitador4" parent="." unique_id=1069524219 instance=ExtResource("20_68gwb")]
-position = Vector2(108862, -1959)
 scale = Vector2(100, 100)
 vida = 5
 radio_orbita = 8500.0
@@ -371,17 +358,10 @@ position = Vector2(44766, -131)
 rotation = -3.1415927
 scale = Vector2(100, 100)
 
-[node name="EnemigoOrbitador6" parent="." unique_id=989031503 instance=ExtResource("20_68gwb")]
-position = Vector2(130706, 3764)
-scale = Vector2(100, 100)
-vida = 5
-radio_orbita = 8500.0
-escena_proyectil = ExtResource("20_h1wto")
-
 [node name="Puerta4" parent="." unique_id=253553658 node_paths=PackedStringArray("enemigos") instance=ExtResource("24_forf0")]
 position = Vector2(48002.004, -617.0001)
 scale = Vector2(7, 7)
-enemigos = [NodePath("../EnemigoOrbitador"), NodePath("../EnemigoOrbitador2")]
+enemigos = [NodePath("../EnemigoOrbitador")]
 
 [node name="Puerta5" parent="." unique_id=1457950837 node_paths=PackedStringArray("enemigos") instance=ExtResource("24_forf0")]
 position = Vector2(90556, -4844)
@@ -391,7 +371,7 @@ enemigos = [NodePath("../EnemigoSaltarin7"), NodePath("../EnemigoSaltarin8"), No
 [node name="Puerta6" parent="." unique_id=1200589335 node_paths=PackedStringArray("enemigos") instance=ExtResource("24_forf0")]
 position = Vector2(121505, -4925)
 scale = Vector2(7, 7)
-enemigos = [NodePath("../EnemigoTorretaTriple3"), NodePath("../EnemigoSaltarin9"), NodePath("../EnemigoOrbitador4"), NodePath("../EnemigoOrbitador5")]
+enemigos = [NodePath("../EnemigoTorretaTriple3"), NodePath("../EnemigoSaltarin9"), NodePath(""), NodePath("../EnemigoOrbitador5")]
 
 [node name="EnemigoSaltarin9" parent="." unique_id=29622806 instance=ExtResource("18_ejyu4")]
 position = Vector2(106565, 5396)
@@ -403,4 +383,4 @@ vidas = 6
 [node name="Puerta7" parent="." unique_id=850632607 node_paths=PackedStringArray("enemigos") instance=ExtResource("24_forf0")]
 position = Vector2(137318, 11357.999)
 scale = Vector2(7, 7)
-enemigos = [NodePath("../EnemigoTorretaTriple4"), null, NodePath("../EnemigoOrbitador6")]
+enemigos = [NodePath("../EnemigoTorretaTriple4"), null, NodePath("")]

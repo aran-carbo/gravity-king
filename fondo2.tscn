@@ -6,10 +6,10 @@
 layer = -100
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=91288519]
-offset_left = -27.0
-offset_top = -30.0
-offset_right = 1214.0
-offset_bottom = 710.0
+offset_left = -53.0
+offset_top = -153.0
+offset_right = 1257.0
+offset_bottom = 893.0
 texture = ExtResource("1_7b0fh")
 expand_mode = 1
 stretch_mode = 6

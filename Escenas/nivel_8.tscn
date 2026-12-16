@@ -172,7 +172,7 @@ rotation = 3.1415927
 scale = Vector2(100, 100)
 
 [node name="Pinchos16" parent="." unique_id=1066625134 instance=ExtResource("14_boglb")]
-position = Vector2(38460, -22943)
+position = Vector2(38364, -22481.998)
 rotation = 3.1415927
 scale = Vector2(100, 100)
 

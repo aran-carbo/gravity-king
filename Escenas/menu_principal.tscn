@@ -13,9 +13,26 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_xv3xs")
 
+[node name="43SinTítulo3" type="Sprite2D" parent="." unique_id=1094004099]
+position = Vector2(897, 354.00003)
+scale = Vector2(0.46660158, 0.44091797)
+texture = ExtResource("2_ft1ng")
+
 [node name="43SinTítulo2" type="Sprite2D" parent="." unique_id=365338533]
 position = Vector2(897, 354.00003)
 scale = Vector2(0.46660158, 0.44091797)
+texture = ExtResource("2_ft1ng")
+
+[node name="43SinTítulo4" type="Sprite2D" parent="43SinTítulo2" unique_id=550032284]
+position = Vector2(-863.6919, 435.45508)
+texture = ExtResource("2_ft1ng")
+
+[node name="43SinTítulo3" type="Sprite2D" parent="43SinTítulo2" unique_id=1565925522]
+position = Vector2(-992.2813, 476.27905)
+texture = ExtResource("2_ft1ng")
+
+[node name="43SinTítulo5" type="Sprite2D" parent="43SinTítulo2" unique_id=225219707]
+position = Vector2(-1637.3712, 614.6267)
 texture = ExtResource("2_ft1ng")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=95759993]
